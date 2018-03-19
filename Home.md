@@ -2,7 +2,7 @@
 # Virtual Pub
 ## _Rede Social de Cervejas Artesanais_
 ***
- **Curso:** Análise e Desenvolvimento de Sistemas
+ **Curso:** Superior de Tecnologia em Análise e Desenvolvimento de Sistemas
 
  **Discente:** Vinicius Ugoski Bacchieri
 
