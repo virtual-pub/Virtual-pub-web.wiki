@@ -23,6 +23,11 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais entre os usuár
 
 ## Levantamento de Requisitos
 ### Requisitos Funcionais
+* [RF 001] Tela de Autenticação;
+* [RF 002] Leitura de Rotulo (mobile);
+* [RF 003] Listagem de cervejas Favoritas;
+* [RF 004] cadastro de Rotulo;
+* [RF 005] Avaliação de Cervejas;
 ### Requisitos Não Funcionais
 ***
 
