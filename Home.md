@@ -2,21 +2,29 @@
 # Virtual Pub
 ## _Rede Social de Cervejas Artesanais_
 ***
+ **Curso:** Análise e Desenvolvimento de Sistemas
 
-### **Curso:** Análise e Desenvolvimento de Sistemas
-### **Discente:** Vinicius Ugoski Bacchieri
-### **Orientador:** Carlos Vinícius Rasch Alves
-### **Email:** vbacch@gmail.com
+ **Discente:** Vinicius Ugoski Bacchieri
+
+ **Orientador:** Carlos Vinícius Rasch Alves
+
+ **Email:** vbacch@gmail.com
 ***
 
 ## Motivação/Justificativa
 A dificuldade de encontrar cervejas artesanais de bom preço e de boa qualidade é um dos motivos principais para o desenvolvimento do aplicativo, outro motivo é o auxilio para os produtores domiciliares de divulgar seus produtos.
+***
+
 ## Objetivo(s)
 ### Geral
 Criar uma Rede Social de compartilhamento de cervejas artesanais entre os usuários, utilizando técnica de sistemas distribuídos, para fins de utilizar o sistema em plataformas diversas.
 ### Específicos
+***
 
 ## Levantamento de Requisitos
 ### Requisitos Funcionais
 ### Requisitos Não Funcionais
+***
+
 ## Cronograma
+***
