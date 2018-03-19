@@ -1,6 +1,10 @@
 ![Logo Fecomercio SENAC](http://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
 # Virtual Pub
+***
+
 ## _Rede Social de Cervejas Artesanais_
+***
+
 ### **Curso:** Análise e Desenvolvimento de Sistemas
 ### **Discente:** Vinicius Ugoski Bacchieri
 ### **Orientador:** Carlos Vinícius Rasch Alves
@@ -11,8 +15,6 @@ A dificuldade de encontrar cervejas artesanais de bom preço e de boa qualidade 
 ### Geral
 Criar uma Rede Social de compartilhamento de cervejas artesanais entre os usuários, utilizando técnica de sistemas distribuídos, para fins de utilizar o sistema em plataformas diversas.
 ### Específicos
-
-1. 
 
 ## Levantamento de Requisitos
 ### Requisitos Funcionais
