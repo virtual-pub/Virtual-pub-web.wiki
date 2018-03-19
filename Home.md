@@ -7,10 +7,13 @@
 ### **Email:** vbacch@gmail.com
 ## Motivação/Justificativa
 A dificuldade de encontrar cervejas artesanais de bom preço e de boa qualidade é um dos motivos principais para o desenvolvimento do aplicativo, outro motivo é o auxilio para os produtores domiciliares de divulgar seus produtos.
-## Objetivos
-### Gerais
-Facilitar a divulgação e a avaliação de cervejas artesanais, pois há um grande número de procuras por diversidade nesse mercado como também há um grande número de pessoas fabricando cervejas artesanais sem o conhecimento dos consumidores.
-### Especificos
+## Objetivo(s)
+### Geral
+Criar uma Rede Social de compartilhamento de cervejas artesanais entre os usuários, utilizando técnica de sistemas distribuídos, para fins de utilizar o sistema em plataformas diversas.
+### Específicos
+
+1. 
+
 ## Levantamento de Requisitos
 ### Requisitos Funcionais
 ### Requisitos Não Funcionais
