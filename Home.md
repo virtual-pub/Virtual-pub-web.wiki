@@ -97,6 +97,10 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> Viabilizar Hospedagem do Sistema </td>
 <td>  </td> <td> </td> <td> </td> <td> X </td> <td> X </td>
 </tr>
-
 </table>
+*Legenda*
+
+:thumbsup: - Etapa concluída
+
+:warning: - Etapa em atraso
 ***
