@@ -21,11 +21,11 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 ### Específicos
 * Analisar as necessidades do usuário;
 * Entender o funcionamento de Redes Sociais;
-* Estudar autenticação com provedores _OAuth _usando o _Laravel Socialite_;
-* Desenvolver _CRUD _ do Sistema
+* Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_;
+* Desenvolver _CRUD_ do Sistema;
 * Estudar a linguagem de programação _C#_;
 * Explorar a ferramenta _Unity_;
-* Estudar _API _de Realidade Aumentada _Vulforia _(Reconhecimento de Rotulo);
+* Estudar _API _ de Realidade Aumentada _Vulforia _(Reconhecimento de Rotulo);
 
 ***
 
