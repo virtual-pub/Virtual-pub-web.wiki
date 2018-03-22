@@ -19,7 +19,7 @@ A dificuldade de encontrar cervejas artesanais de bom preço e de boa qualidade 
 ### Geral
 Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo, para busca, para fins de utilizar o sistema em plataformas diversas.
 ### Específicos
-* Conhecer as necessidades do usuário;
+* Analisar as necessidades do usuário;
 * Entender o funcionamento de Redes Sociais;
 * Estudar autenticação com provedores OAuth usando o Laravel Socialite;
 * Desenvolver CRUD do 
