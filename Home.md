@@ -37,10 +37,10 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * [RF 006] Visualização de feed;
 * [RF 007] visualização de feed;
 ### Requisitos Não Funcionais
-[RNF 001] O projeto deverá ser desenvolvido na linguagem de programação C# na game engine Unity para utilização mobile;
-[RNF 002] O projeto deve respeitar todos os direitos reservados de outras empresas;
-[RNF 002] O projeto deve respeitar todos os direitos reservados de outras empresas;
-[RNF 002] O projeto deve respeitar todos os direitos reservados de outras empresas;
+* [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP;
+* [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller);
+* [RNF 003] O projeto deve respeitar todos os direitos reservados de outras empresas;
+* [RNF 004] O projeto deve respeitar todos os direitos reservados de outras empresas;
 ***
 
 ## Cronograma
