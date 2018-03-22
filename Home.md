@@ -21,11 +21,11 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 ### Específicos
 * Analisar as necessidades do usuário;
 * Entender o funcionamento de Redes Sociais;
-* Estudar autenticação com provedores OAuth usando o Laravel Socialite;
-* Desenvolver CRUD do 
-* Estudar a linguagem de programação C#;
-* Explorar a ferramenta Unity;
-* Estudar API de Realidade Aumentada Vulforia (Reconhecimento de Rotulo);
+* Estudar autenticação com provedores _OAuth _usando o _Laravel Socialite_;
+* Desenvolver _CRUD _ do Sistema
+* Estudar a linguagem de programação _C#_;
+* Explorar a ferramenta _Unity_;
+* Estudar _API _de Realidade Aumentada _Vulforia _(Reconhecimento de Rotulo);
 
 ***
 
@@ -36,8 +36,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * [RF 003] Listagem de cervejas Favoritas;
 * [RF 004] Cadastro de Rotulo;
 * [RF 005] Avaliação de Cervejas;
-* [RF 006] Visualização de feed;
-* [RF 007] visualização de feed;
+* [RF 006] Visualização de Feed;
+
 ### Requisitos Não Funcionais
 * [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP;
 * [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller);
