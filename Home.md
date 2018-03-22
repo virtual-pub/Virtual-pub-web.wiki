@@ -17,8 +17,14 @@ A dificuldade de encontrar cervejas artesanais de bom preço e de boa qualidade 
 
 ## Objetivo(s)
 ### Geral
-Criar uma Rede Social de compartilhamento de cervejas artesanais entre os usuários, utilizando técnica de sistemas distribuídos, para fins de utilizar o sistema em plataformas diversas.
+Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo, para busca, para fins de utilizar o sistema em plataformas diversas.
 ### Específicos
+* Conhecer as necessidades do usuário;
+* Entender o funcionamento de Redes Sociais;
+* Estudar a linguagem de programação C#;
+* Explorar a ferramenta Unity;
+* Estudar API de Realidade Aumentada Vulforia (Reconhecimento de Rotulo);
+
 ***
 
 ## Levantamento de Requisitos
@@ -26,9 +32,15 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais entre os usuár
 * [RF 001] Tela de Autenticação;
 * [RF 002] Leitura de Rotulo (mobile);
 * [RF 003] Listagem de cervejas Favoritas;
-* [RF 004] cadastro de Rotulo;
+* [RF 004] Cadastro de Rotulo;
 * [RF 005] Avaliação de Cervejas;
+* [RF 006] Visualização de feed;
+* [RF 007] visualização de feed;
 ### Requisitos Não Funcionais
+[RNF 001] O projeto deverá ser desenvolvido na linguagem de programação C# na game engine Unity para utilização mobile;
+[RNF 002] O projeto deve respeitar todos os direitos reservados de outras empresas;
+[RNF 002] O projeto deve respeitar todos os direitos reservados de outras empresas;
+[RNF 002] O projeto deve respeitar todos os direitos reservados de outras empresas;
 ***
 
 ## Cronograma
