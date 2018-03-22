@@ -20,7 +20,8 @@ usuarios afim de conhecer novas marcas e expressar suas impressões.
 
 ## Objetivo(s)
 ### Geral
-Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo, para busca, para fins de utilizar o sistema em plataformas diversas.
+Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos)para fins de utilizar o sistema em plataformas diversas.
+
 ### Específicos
 * Analisar as necessidades do usuário;
 * Entender o funcionamento de Redes Sociais;
