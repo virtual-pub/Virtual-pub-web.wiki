@@ -12,7 +12,10 @@
 ***
 
 ## Motivação/Justificativa
-A dificuldade de encontrar cervejas artesanais de bom preço e de boa qualidade é um dos motivos principais para o desenvolvimento do aplicativo, outro motivo é o auxilio para os produtores domiciliares de divulgar seus produtos.
+Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, 
+sinto a nessecidade de prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
+sentido de sua divulgação avaliação e consumo, bem como promover uma integração social entre seus
+usuarios afim de conhecer novas marcas e expressar suas impressões.
 ***
 
 ## Objetivo(s)
