@@ -30,7 +30,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * Estudar a linguagem de programação _C#_;
 * Explorar a ferramenta _Unity_;
 * Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rotulo);
-
+* Desenvolver _API_ Web Service.
+* Desenvolver _App_ com função de reconhecimento de rotulo;
 ***
 
 ## Levantamento de Requisitos
