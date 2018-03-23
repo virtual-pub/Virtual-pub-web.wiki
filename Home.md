@@ -11,7 +11,7 @@
  **Email:** vbacch@gmail.com
 ***
 
-## Motivação/Justificativa
+## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, 
 sinto a nessecidade de prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
 sentido de sua divulgação avaliação e consumo, bem como promover uma integração social entre seus
