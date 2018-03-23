@@ -58,51 +58,16 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> MAI </td>
 <td> JUN </td>
 <td> JUL </td>
+<td> AGO </td>
+<td> SET </td>
+<td> OUT </td>
+<td> NOV </td>
+<td> DEZ </td>
 </tr>
 <tr>
-<td> Levantar de Pré-Requisitos </td>
-<td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td>
+<td> </td>
+<td> </td>
 </tr> 
-<tr> 
-<td> Desenvolver Documentações </td>
-<td> X </td> <td> X </td> <td> X </td> <td> </td> <td> </td>
-</tr> 
-<tr> 
-<td> Desenvolver Diagrama de Caso de Uso </td>
-<td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td>
-</tr>
-<tr> 
-<td> Desenvolver Diagrama ER </td>
-<td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td>
-</tr>
-<tr> 
-<td> Implementar Entidades </td>
-<td> X </td> <td> X </td> <td> X </td> <td> </td> <td> </td>
-</tr>
-<tr> 
-<td> Implementar do Banco de Dados </td>
-<td> X </td> <td> X </td> <td> X </td> <td> X </td> <td> X </td>
-</tr>
-<tr>
-<td> Iniciar Desenvolvimento da Área Administrativa </td>
-<td> X </td> <td> X </td> <td> X </td> <td> X </td> <td> X </td>
-</tr>
-<tr>
-<td> Iniciar Desenvolvimento da Área Do Usuário </td>
-<td> X </td> <td> X </td> <td> X </td> <td> X </td> <td> X </td>
-</tr>
-<tr>
-<td> Iniciar Desenvolvimento do Aplicativo </td>
-<td> X </td> <td> X </td> <td> X </td> <td> X </td> <td> X </td>
-</tr>
-<tr>
-<td> Realizar Testes e Correções </td>
-<td> X </td> <td> X </td> <td> X </td> <td> X </td> <td> X </td>
-</tr>
-<tr>
-<td> Viabilizar Hospedagem do Sistema </td>
-<td>  </td> <td> </td> <td> </td> <td> X </td> <td> X </td>
-</tr>
 </table>
 *Legenda*
 
