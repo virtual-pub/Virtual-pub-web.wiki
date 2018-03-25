@@ -30,8 +30,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * Estudar a linguagem de programação _C#_;
 * Explorar a ferramenta _Unity_;
 * Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rotulo);
-* Desenvolver _API_ Web Service.
-* Desenvolver _App_ com função de reconhecimento de rotulo;
+* Desenvolver _API_ Web Service;
+* Desenvolver _App_ com função de reconhecimento de rotulo.
 ***
 
 ## Levantamento de Requisitos
@@ -65,9 +65,49 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> DEZ </td>
 </tr>
 <tr>
+<td>Analisar as necessidades do usuário </td>
 <td> </td>
+</tr>
+<tr>
+<td>Analisar as necessidades do usuário </td>
 <td> </td>
 </tr> 
+<tr>
+<td>Analisar as necessidades do usuário </td>
+<td> </td>
+</tr> 
+<tr>
+<td>Entender o funcionamento de Redes Sociais </td>
+<td> </td>
+</tr> 
+<tr>
+<td>Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_ </td>
+<td> </td>
+</tr> 
+<tr>
+<td>Desenvolver _CRUD_ do Sistema </td>
+<td> </td>
+</tr> 
+<tr>
+<td>Estudar a linguagem de programação _C#_ </td>
+<td> </td>
+</tr> 
+<tr>
+<td>Explorar a ferramenta _Unity_</td>
+<td> </td>
+</tr> 
+<tr>
+<td>Estudar _API_ de Realidade Aumentada _Vulforia_ </td>
+<td> </td>
+</tr>
+<tr>
+<td>Desenvolver _API_ Web Service</td>
+<td> </td>
+</tr> 
+<tr>
+<td> Desenvolver _App_ com função de reconhecimento de rotulo</td>
+<td> </td>
+</tr>  
 </table>
 *Legenda*
 
