@@ -11,6 +11,8 @@
  **Email:** vbacch@gmail.com
 ***
 ## Redes Sociais
+Redes sociais "virtuais" são websites que permitem compartilhar dados e informações.
+
 As redes sociais podem contribuir para a mobilização dos saberes,
 o reconhecimento das diferentes identidades e a articulação dos pensamentos que
 compõem a coletividade.[Machado;Tijiboy 2005]
