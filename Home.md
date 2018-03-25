@@ -66,52 +66,125 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr>
 <tr>
 <td>Analisar as necessidades do usuário </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr>
 <tr>
-<td>Analisar as necessidades do usuário </td>
-<td> </td>
-</tr> 
-<tr>
-<td>Analisar as necessidades do usuário </td>
-<td> </td>
-</tr> 
-<tr>
 <td>Entender o funcionamento de Redes Sociais </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr> 
 <tr>
 <td>Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_ </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr> 
 <tr>
 <td>Desenvolver _CRUD_ do Sistema </td>
+<td></td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr> 
 <tr>
 <td>Estudar a linguagem de programação _C#_ </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr> 
 <tr>
 <td>Explorar a ferramenta _Unity_</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr> 
 <tr>
 <td>Estudar _API_ de Realidade Aumentada _Vulforia_ </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td> </td>
 </tr>
 <tr>
 <td>Desenvolver _API_ Web Service</td>
 <td> </td>
+<td> </td>
+<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
 </tr> 
 <tr>
 <td> Desenvolver _App_ com função de reconhecimento de rotulo</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
 <td> </td>
 </tr>  
 </table>
 *Legenda*
 
-:thumbsup: - Etapa concluída
-
+:heavy_check_mark: - Etapa concluída
 :warning: - Etapa em atraso
+:heavy_multiplication_x: - Tempo estimado para conclusão da etapa
 ***
