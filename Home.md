@@ -10,6 +10,10 @@
 
  **Email:** vbacch@gmail.com
 ***
+## Redes Sociais
+As redes sociais podem contribuir para a mobilização dos saberes,
+o reconhecimento das diferentes identidades e a articulação dos pensamentos que
+compõem a coletividade.[Machado;Tijiboy 2005]
 
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, 
@@ -27,14 +31,17 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * Entender o funcionamento de Redes Sociais;
 * Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_;
 * Desenvolver _CRUD_ do Sistema;
+* Desenvolver interface do usuário;
+* Desenvolver IA para cervejas favoritas;
 * Estudar a linguagem de programação _C#_;
 * Explorar a ferramenta _Unity_;
 * Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rotulo);
 * Desenvolver _API_ Web Service;
-* Desenvolver _App_ com função de reconhecimento de rotulo.
+* Desenvolver _App_ com função de reconhecimento de rotulo;
 ***
 
 ## Levantamento de Requisitos
+A análise de requisitos é uma das primeiras atividades de desenvolvimento de software. O produto do seu trabalho é a especificação de requisitos, que é define o escopo do software em duas dimensões: Requisito funcional e Requisito não-funcional.
 ### Requisitos Funcionais
 * [RF 001] O usuário poderá fazer publicações em seu perfil;
 * [RF 002] O usuário poderá visualizar publicações de amigos;
@@ -42,17 +49,20 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * [RF 004] O usuário poderá curtir, compartilhar e comentar publicações;
 * [RF 005] O usuário poderá fazer requisição de cerveja, caso ela não esteja no sistema;
 * [RF 006] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma;
-* [RF 005] O usuário poderá visualizar cervejas favoritas;
-* [RF 007] O administrador deverá implementar cervejas no sistema;
-* [RF 008] O administrador terá controle sobre a conta do usuário caso uso improprio do sistema;
-* [RF 009] O administrador deverá Implementar a imagem do rotulo da cerveja na API Vulforia;
-* [RF 010] O administrador deverá validar a requisição do usuário;
-* [RF 011] O usuário poderá fazer publicações em seu perfil;
+* [RF 007] O usuário poderá visualizar cervejas favoritas;
+* [RF 008] O administrador deverá implementar cervejas no sistema;
+* [RF 009] O administrador terá controle sobre a conta do usuário caso uso improprio do sistema;
+* [RF 010] O administrador deverá Implementar a imagem do rotulo da cerveja na API Vulforia;
+* [RF 011] O administrador deverá validar a requisição do usuário;
+* [RF 012] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos;
+* [RF 013] O aplicativo deverá mostrar informações da cerveja através do reconhecimento de rotulo.
 
 ### Requisitos Não Funcionais
 * [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP;
 * [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller);
-* [RNF 003];
+* [RNF 003] Será utilizado framework Bootstrap para desenvolvimento da interface;
+* [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity;
+* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo.
 ***
 
 ## Cronograma
