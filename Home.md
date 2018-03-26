@@ -15,7 +15,10 @@ Redes sociais "virtuais" são websites que permitem compartilhar dados e informa
 
 As redes sociais podem contribuir para a mobilização dos saberes,
 o reconhecimento das diferentes identidades e a articulação dos pensamentos que
-compõem a coletividade.[Machado;Tijiboy 2005]
+compõem a coletividade.[[Machade e Tijiboy](http://www.anpad.org.br/admin/pdf/2013_EnANPAD_EOR200.pdf) 2005]
+
+## Cervejas Artesanais
+Cervejas artesanais são aquelas produzidas quase que de "forma caseira". Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos.[[Brejas](http://www.brejas.com.br/cervejas-artesanais.shtml) 2015]
 
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, 
