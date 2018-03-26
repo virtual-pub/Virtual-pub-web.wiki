@@ -10,6 +10,10 @@
 
  **Email:** vbacch@gmail.com
 ***
+
+## Resumo
+_Virtual pub_ é uma rede social que ajuda consumidores de cervejas artesanais a descobrirem novos tipos e marcas para fins de conhecimento e consumo, além de auxilia os produtores, no sentido de sua divulgação.
+
 ## Redes Sociais
 Redes sociais "virtuais" são websites que permitem compartilhar dados e informações.
 
@@ -29,7 +33,7 @@ usuarios afim de conhecer novas marcas e expressar suas impressões.
 
 ## Objetivo(s)
 ### Geral
-Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em plataformas diversas.
+Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo (em dispositivos moveis) para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em plataformas diversas.
 
 ### Específicos
 * Analisar as necessidades do usuário;
