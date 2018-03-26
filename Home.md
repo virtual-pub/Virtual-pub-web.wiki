@@ -12,7 +12,7 @@
 ***
 
 ## Resumo
-_Virtual pub_ é uma rede social que ajuda consumidores de cervejas artesanais a descobrirem novos tipos e marcas para fins de conhecimento e consumo, além de auxilia os produtores, no sentido de sua divulgação.
+_Virtual pub_ é uma rede social que ajuda consumidores de cervejas artesanais a descobrirem novos tipos e marcas, para fins de conhecimento e consumo, além de auxilia os produtores no sentido de divulgar seu produto.
 
 ## Redes Sociais
 Redes sociais "virtuais" são websites que permitem compartilhar dados e informações.
