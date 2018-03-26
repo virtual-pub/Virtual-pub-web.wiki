@@ -42,11 +42,12 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * Explorar a ferramenta _Unity_;
 * Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rotulo);
 * Desenvolver _API_ Web Service;
-* Desenvolver _App_ com função de reconhecimento de rotulo,
+* Desenvolver _App_ com função de reconhecimento de rotulo;
+* Hospedar sistema na web.
 ***
 
 ## Levantamento de Requisitos
-A análise de requisitos é uma das primeiras atividades de desenvolvimento de software. O produto do seu trabalho é a especificação de requisitos, que é define o escopo do software em duas dimensões: Requisito funcional e Requisito não-funcional.
+
 ### Requisitos Funcionais
 * [RF 001] O usuário poderá fazer publicações em seu perfil;
 * [RF 002] O usuário poderá visualizar publicações de amigos;
@@ -136,7 +137,33 @@ A análise de requisitos é uma das primeiras atividades de desenvolvimento de s
 <td> </td>
 <td> </td>
 <td> </td>
-</tr> 
+</tr>
+ <tr>
+<td>Desenvolver interface do usuário</td>
+<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+ <tr>
+<td>Desenvolver IA para cervejas favoritas</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+</tr>
 <tr>
 <td>Estudar a linguagem de programação _C#_ </td>
 <td>:heavy_multiplication_x:</td>
@@ -201,7 +228,20 @@ A análise de requisitos é uma das primeiras atividades de desenvolvimento de s
 <td>:heavy_multiplication_x:</td>
 <td> </td>
 <td> </td>
-</tr>  
+</tr>
+<tr>
+<td> Hospedagem no sistema na Web</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td> </td>
+</tr>    
 </table>
 *Legenda*
 
