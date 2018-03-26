@@ -23,13 +23,13 @@ Cervejas artesanais são aquelas não industrializadas, produzidas em baixa esca
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, 
 sinto a nessecidade de prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
-sentido de sua divulgação avaliação e consumo, bem como promover uma integração social entre seus
+sentido de sua divulgação, avaliação e consumo, bem como promover uma integração social entre seus
 usuarios afim de conhecer novas marcas e expressar suas impressões.
 ***
 
 ## Objetivo(s)
 ### Geral
-Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o Objetivo de utilizar o sistema em plataformas diversas.
+Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em plataformas diversas.
 
 ### Específicos
 * Analisar as necessidades do usuário;
@@ -42,7 +42,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * Explorar a ferramenta _Unity_;
 * Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rotulo);
 * Desenvolver _API_ Web Service;
-* Desenvolver _App_ com função de reconhecimento de rotulo;
+* Desenvolver _App_ com função de reconhecimento de rotulo,
 ***
 
 ## Levantamento de Requisitos
