@@ -1,4 +1,5 @@
 ![Logo Fecomercio SENAC](http://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
+***
 # Virtual Pub
 ## _Rede Social de Cervejas Artesanais_
 ***
