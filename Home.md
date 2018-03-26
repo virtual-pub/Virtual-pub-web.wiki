@@ -61,9 +61,9 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * [RF 005] O usuário poderá fazer requisição de cerveja, caso ela não esteja no sistema;
 * [RF 006] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma;
 * [RF 007] O usuário poderá visualizar cervejas favoritas;
-* [RF 008] O administrador deverá implementar cervejas no sistema;
+* [RF 008] O administrador deverá cadastrar cervejas no sistema;
 * [RF 009] O administrador terá controle sobre a conta do usuário caso uso improprio do sistema;
-* [RF 010] O administrador deverá Implementar a imagem do rotulo da cerveja na API Vulforia;
+* [RF 010] O administrador deverá cadastrar a imagem do rotulo da cerveja na API Vulforia;
 * [RF 011] O administrador deverá validar a requisição do usuário;
 * [RF 012] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos;
 * [RF 013] O aplicativo deverá mostrar informações da cerveja através do reconhecimento de rotulo.
@@ -79,7 +79,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 ## Cronograma
 <table>
 <tr>
-<td></td>
+<td>:heavy_check_mark:</td>
+<td> </td>
 <td> MAR </td>
 <td> ABR </td>
 <td> MAI </td>
@@ -92,6 +93,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> DEZ </td>
 </tr>
 <tr>
+<td> </td>
 <td>Analisar as necessidades do usuário </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -105,6 +107,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr>
 <tr>
+<td> </td>
 <td>Entender o funcionamento de Redes Sociais </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -118,6 +121,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr> 
 <tr>
+<td> </td>
 <td>Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_ </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -131,6 +135,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr> 
 <tr>
+<td> </td>
 <td>Desenvolver _CRUD_ do Sistema </td>
 <td></td>
 <td>:heavy_multiplication_x:</td>
@@ -143,7 +148,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 <td> </td>
 </tr>
- <tr>
+<tr>
+<td> </td>
 <td>Desenvolver interface do usuário</td>
 <td> </td>
 <td>:heavy_multiplication_x:</td>
@@ -156,7 +162,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 <td> </td>
 </tr>
- <tr>
+<tr>
+<td> </td>
 <td>Desenvolver IA para cervejas favoritas</td>
 <td> </td>
 <td> </td>
@@ -170,6 +177,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr>
 <tr>
+<td> </td>
 <td>Estudar a linguagem de programação _C#_ </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -183,6 +191,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr> 
 <tr>
+<td> </td>
 <td>Explorar a ferramenta _Unity_</td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -196,6 +205,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr> 
 <tr>
+<td> </td>
 <td>Estudar _API_ de Realidade Aumentada _Vulforia_ </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -209,6 +219,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr>
 <tr>
+<td> </td>
 <td>Desenvolver _API_ Web Service</td>
 <td> </td>
 <td> </td>
@@ -222,6 +233,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr> 
 <tr>
+<td> </td>
 <td> Desenvolver _App_ com função de reconhecimento de rotulo</td>
 <td> </td>
 <td> </td>
@@ -235,6 +247,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr>
 <tr>
+<td> </td>
 <td> Hospedagem no sistema na Web</td>
 <td> </td>
 <td> </td>
@@ -248,9 +261,12 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> </td>
 </tr>    
 </table>
-*Legenda*
+
+**Legenda**
 
 :heavy_check_mark: - Etapa concluída
-:warning: - Etapa em atraso
+
 :heavy_multiplication_x: - Tempo estimado para conclusão da etapa
+
+:warning: - Etapa em atraso
 ***
