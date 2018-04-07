@@ -7,7 +7,7 @@
 
  **Discente:** Vinicius Ugoski Bacchieri
 
- **Orientador:** Carlos Vinícius Rasch Alves
+ **Orientador:** Prof. Esp. Carlos Vinícius Rasch Alves
 
  **Email:** vbacch@gmail.com
 ***
