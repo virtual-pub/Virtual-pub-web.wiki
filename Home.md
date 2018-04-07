@@ -30,7 +30,7 @@ Com o aumento de produção e consumo de cervejas artesanais bem como a sua proc
 sentido de sua divulgação, avaliação e consumo, bem como promover uma integração social entre seus
 usuários afim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
 <br>
-Por estes motivos, será desenvolvido uma rede social para que usuários e produtores tenham melhor comunicação e ainda será disponível um aplicativo com reconhecimento de rotulo, para ajudar os usuários, de forma rápida e eficaz,a conhecer o produto.
+Por isto a ideia de desenvolver uma rede social para que usuários e produtores tenham melhor comunicação, e ainda prover um aplicativo com reconhecimento de rotulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz valida e util.
 ***
 
 ## Objetivo(s)
