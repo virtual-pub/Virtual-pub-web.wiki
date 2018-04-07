@@ -41,6 +41,8 @@ Por isso, a ideia de desenvolver uma rede social para que usuários e produtores
 Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo (em dispositivos moveis) para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em plataformas diversas.
 
 ### Específicos
+* Desenvolver Diagrama ER
+* Desenvolver Diagrama de Caso de Uso
 * Analisar as necessidades do usuário;
 * Entender o funcionamento de Redes Sociais;
 * Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_;
