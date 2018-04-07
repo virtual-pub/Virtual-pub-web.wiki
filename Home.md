@@ -11,19 +11,20 @@
 
  **Email:** vbacch@gmail.com
 ***
-
 ## Resumo
 _Virtual pub_ é uma rede social que ajuda consumidores de cervejas artesanais a descobrirem novos tipos e marcas, para fins de conhecimento e consumo, além de auxilia os produtores no sentido de divulgar seu produto.
 
-## Redes Sociais
+## Introdução
+### Redes Sociais
 Redes sociais "virtuais" são websites que permitem compartilhar dados e informações.
 
 As redes sociais podem contribuir para a mobilização dos saberes,
 o reconhecimento das diferentes identidades e a articulação dos pensamentos que
 compõem a coletividade. [[Machade e Tijiboy](http://www.anpad.org.br/admin/pdf/2013_EnANPAD_EOR200.pdf) 2005]
 
-## Cervejas Artesanais
+### Cervejas Artesanais
 Cervejas artesanais são aquelas não industrializadas, produzidas em baixa escala, utilizando-se de matéria-prima natural. Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [[Brejas](http://www.brejas.com.br/cervejas-artesanais.shtml) 2015]
+***
 
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
@@ -31,7 +32,7 @@ sentido de sua divulgação, avaliação e consumo, bem como promover uma integr
 usuários afim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
 <br>
 Por isto a ideia de desenvolver uma rede social para que usuários e produtores tenham melhor comunicação, e ainda prover um aplicativo com reconhecimento de rotulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz valida e util.
-***
+
 
 ## Objetivo(s)
 ### Geral
