@@ -29,16 +29,16 @@ Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando
 ***
 
 ## Motivação
-Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
-sentido de sua divulgação, avaliação e consumo, bem como promover uma integração social entre seus
+Com o aumento de produção e consumo de cervejas artesanais bem como a sua **procura**, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
+sentido de sua **divulgação**, **avaliação **e **consumo**, bem como promover uma integração social entre seus
 usuários afim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
 <br>
-Por isso, a ideia de desenvolver uma rede social para que usuários e produtores tenham melhor comunicação, e ainda prover um aplicativo com reconhecimento de rotulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz valida e útil nos dias atuais.
+Por isso, a ideia de desenvolver uma rede social para que usuários e produtores tenham **melhor comunicação**, e ainda **prover um aplicativo** com reconhecimento de rotulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz valida e útil nos dias atuais.
 
 
 ## Objetivo(s)
 ### Geral
-Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo (em dispositivos moveis) para fins de uma busca mais dinâmica, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em plataformas diversas.
+Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando ferramenta de reconhecimento de rotulo (em dispositivos moveis) para fins de uma **busca mais dinâmica**, além de utilizar a comunicação por API (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em plataformas diversas.
 
 ### Específicos
 * Desenvolver Diagrama ER
@@ -324,7 +324,21 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
 <td> </td>
-</tr>   
+</tr>
+<tr>
+<td> </td>
+<td> Escrever Artigo</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td> </td>
+</tr>  
 </table>
 
 **Legenda**
