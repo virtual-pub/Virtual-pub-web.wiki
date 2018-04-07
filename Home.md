@@ -29,6 +29,8 @@ Cervejas artesanais são aquelas não industrializadas, produzidas em baixa esca
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
 sentido de sua divulgação, avaliação e consumo, bem como promover uma integração social entre seus
 usuários afim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
+<br>
+Por estes motivos, será desenvolvido uma rede social para que usuários e produtores tenham melhor comunicação e ainda será disponível um aplicativo com reconhecimento de rotulo, para fins de ajudar os usuários, de forma rápida e eficaz,a conhecer o produto.
 ***
 
 ## Objetivo(s)
