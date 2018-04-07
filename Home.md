@@ -102,8 +102,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td>Analisar as necessidades do usuário </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
-<td> </td>
-<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
 <td> </td>
 <td> </td>
 <td> </td>
