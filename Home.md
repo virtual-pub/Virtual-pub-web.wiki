@@ -77,7 +77,8 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller);
 * [RNF 003] Será utilizado framework Bootstrap para desenvolvimento da interface;
 * [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity;
-* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo.
+* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo;
+* [RNF 006] O sistema necessitará de internet para comunicação com banco de dados
 ***
 
 ## Cronograma
