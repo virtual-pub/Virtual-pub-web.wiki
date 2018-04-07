@@ -177,6 +177,20 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr>
 <tr>
 <td> </td>
+<td>estudar sobre Inteligência Artificial</td>
+<td> </td>
+<td> </td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
 <td>Estudar a linguagem de programação C# </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
