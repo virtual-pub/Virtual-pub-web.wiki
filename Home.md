@@ -79,6 +79,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 * [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity;
 * [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo;
 * [RNF 006] O sistema necessitará de internet para comunicação com banco de dados;
+* [RNF 006] O banco de dados será desenvolvido em MYSQL;
 * [RNF 007] O sistema utilizará uma API para comunicação entre plataformas.
 ***
 
