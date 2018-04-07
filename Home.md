@@ -58,29 +58,29 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 ## Levantamento de Requisitos
 
 ### Requisitos Funcionais
-* [RF 001] O usuário poderá fazer publicações em seu perfil;
-* [RF 002] O usuário poderá visualizar publicações de amigos;
-* [RF 003] O usuário poderá avaliar e favoritar cervejas;
-* [RF 004] O usuário poderá curtir, compartilhar e comentar publicações;
-* [RF 005] O usuário poderá fazer requisição de cerveja, caso ela não esteja no sistema;
-* [RF 006] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma;
-* [RF 007] O usuário poderá visualizar cervejas favoritas;
-* [RF 008] O administrador deverá cadastrar cervejas no sistema;
-* [RF 009] O administrador terá controle sobre a conta do usuário caso uso improprio do sistema;
-* [RF 010] O administrador deverá cadastrar a imagem do rotulo da cerveja na API Vulforia;
-* [RF 011] O administrador deverá validar a requisição do usuário;
-* [RF 012] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos;
-* [RF 013] O aplicativo deverá mostrar informações da cerveja através do reconhecimento de rotulo.
+* [RF 001] O usuário poderá fazer publicações em seu perfil
+* [RF 002] O usuário poderá visualizar publicações de amigos
+* [RF 003] O usuário poderá avaliar e favoritar cervejas
+* [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
+* [RF 005] O usuário poderá fazer requisição de cerveja, caso ela não esteja no sistema
+* [RF 006] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma
+* [RF 007] O usuário poderá visualizar cervejas favoritas
+* [RF 008] O administrador deverá cadastrar cervejas no sistema
+* [RF 009] O administrador terá controle sobre a conta do usuário caso uso improprio do sistema
+* [RF 010] O administrador deverá cadastrar a imagem do rotulo da cerveja na API Vulforia
+* [RF 011] O administrador deverá validar a requisição do usuário
+* [RF 012] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos
+* [RF 013] O aplicativo deverá mostrar informações da cerveja através do reconhecimento de rotulo
 
 ### Requisitos Não Funcionais
-* [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP;
-* [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller);
-* [RNF 003] Será utilizado framework Bootstrap para desenvolvimento da interface;
-* [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity;
-* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo;
-* [RNF 006] O sistema necessitará de internet para comunicação com banco de dados;
-* [RNF 006] O banco de dados será desenvolvido em MYSQL;
-* [RNF 007] O sistema utilizará uma API para comunicação entre plataformas.
+* [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP
+* [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller)
+* [RNF 003] Será utilizado framework Bootstrap para desenvolvimento da interface
+* [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity
+* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo
+* [RNF 006] O sistema necessitará de internet para comunicação com banco de dados
+* [RNF 006] O banco de dados será desenvolvido em MYSQL
+* [RNF 007] O sistema utilizará uma API para comunicação entre plataformas
 ***
 
 ## Cronograma
