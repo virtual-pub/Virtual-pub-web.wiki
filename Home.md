@@ -102,6 +102,34 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 <td> DEZ </td>
 </tr>
 <tr>
+<td>:heavy_check_mark:</td>
+<td>Desenvolver Diagrama ER </td>
+<td>:heavy_multiplication_x:</td>
+<td></td>
+<td></td>
+<td></td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<tr>
+<td>:heavy_check_mark:</td>
+<td>Desenvolver Diagrama de Caso de Uso </td>
+<td>:heavy_multiplication_x:</td>
+<td></td>
+<td></td>
+<td></td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
 <td> </td>
 <td>Analisar as necessidades do usuário </td>
 <td>:heavy_multiplication_x:</td>
