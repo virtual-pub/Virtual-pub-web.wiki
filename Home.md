@@ -26,10 +26,9 @@ compõem a coletividade. [[Machade e Tijiboy](http://www.anpad.org.br/admin/pdf/
 Cervejas artesanais são aquelas não industrializadas, produzidas em baixa escala, utilizando-se de matéria-prima natural. Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [[Brejas](http://www.brejas.com.br/cervejas-artesanais.shtml) 2015]
 
 ## Motivação
-Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, 
-sinto a nessecidade de prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
+Com o aumento de produção e consumo de cervejas artesanais bem como a sua procura, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
 sentido de sua divulgação, avaliação e consumo, bem como promover uma integração social entre seus
-usuarios afim de conhecer novas marcas e expressar suas impressões.
+usuários afim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
 ***
 
 ## Objetivo(s)
@@ -122,7 +121,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr> 
 <tr>
 <td> </td>
-<td>Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_ </td>
+<td>Estudar autenticação com provedores OAuth usando o Laravel Socialite </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -136,7 +135,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr> 
 <tr>
 <td> </td>
-<td>Desenvolver _CRUD_ do Sistema </td>
+<td>Desenvolver CRUD do Sistema </td>
 <td></td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -178,7 +177,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr>
 <tr>
 <td> </td>
-<td>Estudar a linguagem de programação _C#_ </td>
+<td>Estudar a linguagem de programação C# </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -192,7 +191,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr> 
 <tr>
 <td> </td>
-<td>Explorar a ferramenta _Unity_</td>
+<td>Explorar a ferramenta Unity</td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -206,7 +205,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr> 
 <tr>
 <td> </td>
-<td>Estudar _API_ de Realidade Aumentada _Vulforia_ </td>
+<td>Estudar API de Realidade Aumentada Vulforia </td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
 <td>:heavy_multiplication_x:</td>
@@ -220,7 +219,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr>
 <tr>
 <td> </td>
-<td>Desenvolver _API_ Web Service</td>
+<td>Desenvolver API Web Service</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -234,7 +233,7 @@ Criar uma Rede Social de compartilhamento de cervejas artesanais, utilizando fer
 </tr> 
 <tr>
 <td> </td>
-<td> Desenvolver _App_ com função de reconhecimento de rotulo</td>
+<td> Desenvolver App com função de reconhecimento de rotulo</td>
 <td> </td>
 <td> </td>
 <td> </td>
