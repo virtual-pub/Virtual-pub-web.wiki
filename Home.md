@@ -313,6 +313,20 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 </tr>
 <tr>
 <td> </td>
+<td> Escrever Relatorio</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td>:heavy_multiplication_x:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
 <td> Escrever Artigo</td>
 <td> </td>
 <td> </td>
@@ -325,20 +339,6 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td>:heavy_multiplication_x:</td>
 <td> </td>
 </tr>
-<tr>
-<td> </td>
-<td> Escrever Artigo</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td> </td>
-</tr>  
 </table>
 
 **Legenda**
