@@ -26,6 +26,9 @@ compõem a coletividade. [[Machade e Tijiboy](http://www.anpad.org.br/admin/pdf/
 Cervejas artesanais são aquelas não industrializadas, produzidas em baixa escala, utilizando-se de matéria-prima natural. 
 
 Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [[Brejas](http://www.brejas.com.br/cervejas-artesanais.shtml) 2015]
+
+### Realidade Aumentada
+Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real.
 ***
 
 ## Motivação
