@@ -92,6 +92,9 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * [RNF 006] O banco de dados será desenvolvido em MYSQL
 * [RNF 007] O sistema utilizará uma API para comunicação entre plataformas
 ***
+## Diagramas
+### Caso de Uso
+![Diagrama de Caso de Uso](https://www.dropbox.com/s/dru3tqejibuqv9y/diagrama_caso_uso.png?dl=0)
 
 ## Cronograma
 <table>
