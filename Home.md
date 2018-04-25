@@ -112,7 +112,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td>:heavy_check_mark:</td>
 <td>Desenvolver Diagrama ER </td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
 <td></td>
 <td></td>
 <td></td>
@@ -127,7 +127,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td>:heavy_check_mark:</td>
 <td>Desenvolver Diagrama de Caso de Uso </td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
 <td></td>
 <td></td>
 <td></td>
@@ -140,10 +140,10 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 </tr>
 <td> </td>
 <td>Analisar as necessidades do usuário </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -154,8 +154,8 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td> </td>
 <td>Entender o funcionamento de Redes Sociais </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -168,9 +168,9 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td> </td>
 <td>Estudar autenticação com provedores OAuth usando o Laravel Socialite </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -183,8 +183,8 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td>Desenvolver CRUD do Sistema </td>
 <td></td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -197,11 +197,11 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td>Desenvolver interface do usuário</td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -213,12 +213,12 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td> </td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 </tr>
 <tr>
@@ -226,8 +226,8 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td>estudar sobre Inteligência Artificial</td>
 <td> </td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
 <td></td>
 <td></td>
 <td></td>
@@ -238,10 +238,10 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td> </td>
 <td>Estudar a linguagem de programação C# </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -252,9 +252,9 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td> </td>
 <td>Explorar a ferramenta Unity</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -266,11 +266,11 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td> </td>
 <td>Estudar API de Realidade Aumentada Vulforia </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -283,10 +283,10 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td> </td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -297,11 +297,11 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td> </td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 <td> </td>
 </tr>
@@ -313,18 +313,18 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td> </td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 </tr>
 <tr>
 <td> </td>
 <td> Escrever Relatorio</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td></td>
 <td></td>
 <td></td>
@@ -339,12 +339,12 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td> </td>
 <td> </td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
-<td>:heavy_multiplication_x:</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 </tr>
 </table>
@@ -353,7 +353,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 
 :heavy_check_mark: - Etapa concluída
 
-:heavy_multiplication_x: - Tempo estimado para conclusão da etapa
+x - Tempo estimado para conclusão da etapa
 
 :warning: - Etapa em atraso
 ***
