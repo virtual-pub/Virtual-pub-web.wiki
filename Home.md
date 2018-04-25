@@ -59,7 +59,12 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * Desenvolver _App_ com função de reconhecimento de rotulo;
 * Hospedar sistema na web.
 ***
-
+## Tecnologias utilizadas
+* [MySQL](https://dev.mysql.com/doc/)
+* [Laravel 5.6]
+* [Unity 2017](https://unity3d.com/pt/learn)
+* [Vuforia](https://www.vuforia.com/tools-and-resources.html)
+***
 ## Levantamento de Requisitos
 
 ### Requisitos Funcionais
