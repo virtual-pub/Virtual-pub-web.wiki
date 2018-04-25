@@ -152,7 +152,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 </tr>
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>Entender o funcionamento de Redes Sociais </td>
 <td>x</td>
 <td>x</td>
