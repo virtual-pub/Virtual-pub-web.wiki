@@ -94,7 +94,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ***
 ## Diagramas
 ### Caso de Uso
-![Diagrama de Caso de Uso](https://www.dropbox.com/s/dru3tqejibuqv9y/diagrama_caso_uso.png?dl=0)
+![Diagrama de Caso de Uso](https://github.com/virtual-pub/Virtual-pub-web/blob/front-end/public/images/diagramas/diagrama_caso_uso.png)
 
 ## Cronograma
 <table>
