@@ -113,7 +113,9 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ### Caso de Uso
 ![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/39868537-656c688e-5430-11e8-8294-2f836d242585.png)
 
-
+### Entidade Relacionamento
+![diagramaer](https://user-images.githubusercontent.com/17688784/39875037-de4701d2-5445-11e8-883a-2805feebc2ad.png)
+***
 ## Cronograma
 <table>
 <tr>
@@ -187,7 +189,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 </tr> 
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>Estudar autenticação com provedores OAuth usando o Laravel Socialite </td>
 <td>x</td>
 <td>x</td>
