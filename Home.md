@@ -1,4 +1,4 @@
-![Logo Fecomercio SENAC](http://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
+![Logo Fecomercio SENAC](https://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
 ***
 # Virtual Pub
 ## _Rede Social de Cervejas Artesanais_
@@ -28,7 +28,7 @@ Cervejas artesanais são aquelas não industrializadas, produzidas em baixa esca
 Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [[Brejas](http://www.brejas.com.br/cervejas-artesanais.shtml) 2015]
 
 ### Realidade Aumentada
-Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real.
+Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real, ela mantém o usuário no seu ambiente físico e transporta o ambiente virtual para o espaço do usuário, permitindo a interação com o mundo virtual, de maneira mais natural e sem necessidade de treinamento ou adaptação.
 ***
 
 ## Motivação
@@ -60,10 +60,27 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * Hospedar sistema na web.
 ***
 ## Tecnologias utilizadas
-* [MySQL](https://dev.mysql.com/doc/)
-* [Laravel 5.6](https://laravel.com/docs/5.6)
-* [Unity 2017](https://unity3d.com/pt/learn)
-* [Vuforia](https://www.vuforia.com/tools-and-resources.html)
+**Mysql 8.0 - Banco de Dados**
+<br>
+<a href="https://dev.mysql.com/doc/"><img src="http://www.pngall.com/wp-content/uploads/2016/05/MySQL-Logo.png" alt="MySQL" width="100px" height="75px"/></a>
+
+**Laravel 5.6 - Framework PHP**
+<br>
+<a href="https://laravel.com/docs/5.6"><img src="https://github.com/laravel/art/blob/master/Laravel-l-slant.svg" alt="Laravel 5.6" width="100px" height="75px"/></a>
+
+**Unity 2017.2 - IDE**
+<br>
+<a href="https://unity3d.com/pt/learn/tutorials"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Unity_Technologies_logo.svg/2000px-Unity_Technologies_logo.svg.png" alt="Unity" width="100px" height="45px"/></a>
+
+**Vuforia - API de Realidade Aumentada**
+<br>
+<a href="https://www.vuforia.com/"><img src="https://cms-assets.tutsplus.com/uploads/users/34/posts/27693/preview_image/vuforia.jpg" alt="Vuforia" width="100px" height="75px"/></a>
+
+***
+## Linguagens utilizadas
+<img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
+<img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
+
 ***
 ## Levantamento de Requisitos
 
@@ -94,7 +111,8 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ***
 ## Diagramas
 ### Caso de Uso
-![Diagrama de Caso de Uso](https://github.com/virtual-pub/Virtual-pub-web/blob/front-end/public/images/diagramas/diagrama_caso_uso.png)
+![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/39868537-656c688e-5430-11e8-8294-2f836d242585.png)
+
 
 ## Cronograma
 <table>
@@ -268,7 +286,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 </tr> 
 <tr>
 <td> </td>
-<td>Estudar API de Realidade Aumentada Vulforia </td>
+<td>Estudar API de Realidade Aumentada Vulforia</td>
 <td>x</td>
 <td>x</td>
 <td>x</td>
@@ -311,16 +329,16 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <tr>
 <td> </td>
 <td> Hospedagem no sistema na Web</td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td></td>
+<td></td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
-<td>x</td>
-<td> </td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td> </td>
