@@ -89,9 +89,9 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * [RF 002] O usuário poderá visualizar publicações de amigos
 * [RF 003] O usuário poderá avaliar e favoritar cervejas
 * [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
-* [RF 005] O Fabricante da cerveja poderá cadastrar suas cervejas
-* [RF 006] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma
-* [RF 007] O usuário poderá visualizar cervejas favoritas
+* [RF 005] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma
+* [RF 006] O usuário poderá visualizar cervejas favoritas
+* [RF 007] O Fabricante da cerveja poderá cadastrar suas cervejas
 * [RF 008] O mantenedor deverá cadastrar cervejas no sistema
 * [RF 009] O mantenedor terá controle sobre a conta do usuário caso uso improprio do sistema
 * [RF 010] O mantenedor deverá cadastrar a imagem do rotulo da cerveja na API Vulforia
