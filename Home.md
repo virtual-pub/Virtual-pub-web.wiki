@@ -89,15 +89,13 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * [RF 002] O usuário poderá visualizar publicações de amigos
 * [RF 003] O usuário poderá avaliar e favoritar cervejas
 * [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
-* [RF 005] O usuário poderá fazer requisição de cerveja, caso ela não esteja no sistema
+* [RF 005] O Fabricante da cerveja poderá cadastrar suas cervejas
 * [RF 006] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma
 * [RF 007] O usuário poderá visualizar cervejas favoritas
-* [RF 008] O administrador deverá cadastrar cervejas no sistema
-* [RF 009] O administrador terá controle sobre a conta do usuário caso uso improprio do sistema
-* [RF 010] O administrador deverá cadastrar a imagem do rotulo da cerveja na API Vulforia
-* [RF 011] O administrador deverá validar a requisição do usuário
-* [RF 012] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos
-* [RF 013] O aplicativo deverá mostrar informações da cerveja através do reconhecimento de rotulo
+* [RF 008] O mantenedor deverá cadastrar cervejas no sistema
+* [RF 009] O mantenedor terá controle sobre a conta do usuário caso uso improprio do sistema
+* [RF 010] O mantenedor deverá cadastrar a imagem do rotulo da cerveja na API Vulforia
+* [RF 011] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos
 
 ### Requisitos Não Funcionais
 * [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP
@@ -114,7 +112,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/39868537-656c688e-5430-11e8-8294-2f836d242585.png)
 
 ### Entidade Relacionamento
-![diagramaer](https://user-images.githubusercontent.com/17688784/39875037-de4701d2-5445-11e8-883a-2805feebc2ad.png)
+![diagramaer](https://user-images.githubusercontent.com/17688784/40171543-ed8b10fa-59a1-11e8-8a1b-774fe3130321.png)
 ***
 ## Cronograma
 <table>
@@ -208,7 +206,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td></td>
 <td>x</td>
 <td>x</td>
-<td> </td>
+<td>x</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -273,7 +271,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 </tr> 
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>Explorar a ferramenta Unity</td>
 <td>x</td>
 <td>x</td>
@@ -348,7 +346,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td></td>
+<td>x</td>
 <td></td>
 <td></td>
 <td></td>
