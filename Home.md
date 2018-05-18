@@ -59,6 +59,11 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * Desenvolver _App_ com função de reconhecimento de rotulo;
 * Hospedar sistema na web.
 ***
+## Linguagens utilizadas
+<img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
+<img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
+***
+
 ## Tecnologias utilizadas
 **Mysql 8.0 - Banco de Dados**
 <br>
@@ -75,11 +80,6 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 **Vuforia - API de Realidade Aumentada**
 <br>
 <a href="https://www.vuforia.com/"><img src="https://cms-assets.tutsplus.com/uploads/users/34/posts/27693/preview_image/vuforia.jpg" alt="Vuforia" width="100px" height="75px"/></a>
-
-***
-## Linguagens utilizadas
-<img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
-<img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
 
 ***
 ## Levantamento de Requisitos
