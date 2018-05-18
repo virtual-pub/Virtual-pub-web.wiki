@@ -112,6 +112,9 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 
 ### Entidade Relacionamento
 ![diagramaer](https://user-images.githubusercontent.com/17688784/40234648-01ddfae0-5a7e-11e8-9b40-0d2f87429365.png)
+
+**Descrição das Tabelas do Banco de Dados**
+1. **Cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja,  o campo **idCerveja**, representa o identificador de cada cerveja. O campo **nome**, define o nome da cerveja. O campo **IBU** (_International Bitterness Unit_), em português, _Unidade Internacional do Amargor_ é o campo que define o nível de amargor da cerveja. O campo **ABV** (_Alcohol by Volume_), em português, _Álcool por Volume_ é o campo que define o volume alcoólico da cerveja. O campo **SRM** (_Standard Reference Method_)
 ***
 ## Cronograma
 <table>
