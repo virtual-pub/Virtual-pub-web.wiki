@@ -62,7 +62,6 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ## Linguagens utilizadas
 <img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
 <img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
-***
 
 ## Tecnologias utilizadas
 **Mysql 8.0 - Banco de Dados**
