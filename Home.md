@@ -114,7 +114,13 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ![diagramaer](https://user-images.githubusercontent.com/17688784/40234648-01ddfae0-5a7e-11e8-9b40-0d2f87429365.png)
 
 **Descrição das Tabelas do Banco de Dados**
-1. **Cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja,  o campo **idCerveja**, representa o identificador de cada cerveja. O campo **nome**, define o nome da cerveja. O campo **IBU** (_International Bitterness Unit_), em português, _Unidade Internacional do Amargor_ é o campo que define o nível de amargor da cerveja. O campo **ABV** (_Alcohol by Volume_), em português, _Álcool por Volume_ é o campo que define o volume alcoólico da cerveja. O campo **SRM** (_Standard Reference Method_)
+1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
+2. **copo:** A tabela _copo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_. 
+3. **estilo:** A tabela _estilo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_.
+4. **coloracao:** A tabela _coloracao_ contém o campo id, nome e hexadecimal e também faz uma ligação 1:N com a tabela _cerveja_.
+5. **usuario:** Outra tabela Principal do sistema, a tabela usuario contem informações importantes para o funcionamento do sistema, tais como: Nome, email, senha, foto, telefone, um campo para uma breve descrição e outro que define se o usuario e ativo ou não. 
+6. **avaliacao_cerveja:** Tabela de ligação N:M entre cerveja e usuario, ela contem a chave estrangeira de cada uma das tabelas alem de um campo para o usuario dar nota e outro (_comentario_) para ele comentar sobre a cerveja.
+7. **regra:**
 ***
 ## Cronograma
 <table>
