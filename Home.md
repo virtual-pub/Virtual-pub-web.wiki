@@ -109,10 +109,10 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ***
 ## Diagramas
 ### Caso de Uso
-![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/39868537-656c688e-5430-11e8-8294-2f836d242585.png)
+![Diagrama de Caso de Uso]((https://user-images.githubusercontent.com/17688784/40234363-fb90bb06-5a7c-11e8-9950-9d0b36323188.png)
 
 ### Entidade Relacionamento
-![diagramaer](https://user-images.githubusercontent.com/17688784/40172418-c6189a62-59a4-11e8-8029-a5d15b4ac6a8.png)
+![diagramaer](https://user-images.githubusercontent.com/17688784/40234394-15dc1762-5a7d-11e8-933e-6f9d29f55d08.png)
 ***
 ## Cronograma
 <table>
