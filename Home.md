@@ -125,7 +125,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 9. **permissao:** Esta tabela possui os campos id e nome e nela são inseridas as permissões do sistema como por exemplo _criar publicação_.
 10. **permissao_regra:** Tabela de ligação N:M entre as tabelas _permissao_ e _regra_ e define o que cada tipo de usuário pode fazer no sistema.
 11. **avaliacao_fabricante:** Tabela de ligação N:M entre a tabela _usuario_ que assim como a tabela _avaliacao_cerveja_ contem um campo para o usuário dar nota e um campo para ele comentar.
-12. **amizade:** Tabela de ligação N:M entre as tabela _usuario_ com um campo _amizade_ para definir se tais usuários são amigos.
+12. **amizade:** Tabela de ligação N:M entre a tabela _usuario_ com um campo _amizade_ para definir se tais usuários são amigos.
 13. **publicacao:** Esta tabela contem os campos id, text_area, img e idusuario. A tabela _publicacao_ tem como função fazer o usuário publicar algo na rede social.
 14. **curtida_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _curtida_ que faz com que o usuário possa curtir uma publicação
 15. **comentario_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _comentario_ que faz com que o usuário possa comentar uma publicação
