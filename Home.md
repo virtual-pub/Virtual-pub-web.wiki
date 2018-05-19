@@ -12,7 +12,7 @@
  **Email:** vbacch@gmail.com
 ***
 ## Resumo
-_Virtual pub_ é uma rede social que **ajuda consumidores** de cervejas artesanais a descobrirem novos **tipos e marcas**, para fins de **conhecimento e consumo**, além de auxiliar os produtores no sentido de **divulgar seu produto**.
+_Virtual pub_ é uma rede social que **ajuda consumidores** de cervejas artesanais a descobrirem novos **tipos e marcas**, para fins de **conhecimento e consumo**, além de auxiliar os fabricantes no sentido de **divulgar seu produto**.
 
 ## Introdução
 ### Redes Sociais
