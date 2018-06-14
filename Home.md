@@ -126,7 +126,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/40234363-fb90bb06-5a7c-11e8-9950-9d0b36323188.png)
 
 ### Entidade Relacionamento
-![diagramaer](https://user-images.githubusercontent.com/17688784/41413303-137809a8-6fb9-11e8-9f0c-20bdc2f511eb.png)
+![Diagrama ER](https://user-images.githubusercontent.com/17688784/41414108-7d541f40-6fbb-11e8-86eb-2eda22c14a8a.png)
 
 **Descrição das Tabelas do Banco de Dados**
 1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
@@ -134,16 +134,17 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 3. **estilo:** A tabela _estilo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_.
 4. **coloracao:** A tabela _coloracao_ contém o campo id, nome e hexadecimal e também faz uma ligação 1:N com a tabela _cerveja_.
 5. **usuario:** Outra tabela principal do sistema, a tabela _usuario_ contem informações importantes para o funcionamento do sistema, tais como: Nome, email, senha, foto, telefone, um campo para uma breve descrição e outro que define se o usuario e ativo ou não. 
-6. **avaliacao_cerveja:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contem a chave estrangeira de cada uma das tabelas alem de um campo para o usuário dar nota e outro (_comentario_) para ele comentar sobre a cerveja.
-7. **regra:** A tabela possui os campos id e nome. A tabela regra contem os tipos de usuário do sistema.
-8. **regra_usuario:** Tabela de ligação N:M entre as tabelas _regra_ e _usuario_ e define qual o tipo do usuário.
-9. **permissao:** Esta tabela possui os campos id e nome e nela são inseridas as permissões do sistema como por exemplo _criar publicação_.
-10. **permissao_regra:** Tabela de ligação N:M entre as tabelas _permissao_ e _regra_ e define o que cada tipo de usuário pode fazer no sistema.
-11. **avaliacao_fabricante:** Tabela de ligação N:M entre a tabela _usuario_ que assim como a tabela _avaliacao_cerveja_ contem um campo para o usuário dar nota e um campo para ele comentar.
-12. **amizade:** Tabela de ligação N:M entre a tabela _usuario_ com um campo _amizade_ para definir se tais usuários são amigos.
-13. **publicacao:** Esta tabela contem os campos id, text_area, img e idusuario. A tabela _publicacao_ tem como função fazer o usuário publicar algo na rede social.
-14. **curtida_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _curtida_ que faz com que o usuário possa curtir uma publicação
-15. **comentario_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _comentario_ que faz com que o usuário possa comentar uma publicação
+6. **cervejas_favoritas:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contem a chave estrangeira de cada uma das tabelas alem de um campo _favorita_ para definir se a cerveja é ou não favorita.
+7. **avaliacao_cerveja:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contem a chave estrangeira de cada uma das tabelas alem de um campo para o usuário dar nota e outro (_comentario_) para ele comentar sobre a cerveja.
+8. **regra:** A tabela possui os campos id e nome. A tabela regra contem os tipos de usuário do sistema.
+9. **regra_usuario:** Tabela de ligação N:M entre as tabelas _regra_ e _usuario_ e define qual o tipo do usuário.
+10. **permissao:** Esta tabela possui os campos id e nome e nela são inseridas as permissões do sistema como por exemplo _criar publicação_.
+11. **permissao_regra:** Tabela de ligação N:M entre as tabelas _permissao_ e _regra_ e define o que cada tipo de usuário pode fazer no sistema.
+12. **avaliacao_fabricante:** Tabela de ligação N:M entre a tabela _usuario_ que assim como a tabela _avaliacao_cerveja_ contem um campo para o usuário dar nota e um campo para ele comentar.
+13. **amizade:** Tabela de ligação N:M entre a tabela _usuario_ com um campo _amizade_ para definir se tais usuários são amigos.
+14. **publicacao:** Esta tabela contem os campos id, text_area, img e idusuario. A tabela _publicacao_ tem como função fazer o usuário publicar algo na rede social.
+15. **curtida_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _curtida_ que faz com que o usuário possa curtir uma publicação
+16. **comentario_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _comentario_ que faz com que o usuário possa comentar uma publicação
 ***
 ## Cronograma
 <table>
