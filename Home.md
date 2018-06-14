@@ -30,7 +30,22 @@ Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando
 ### Realidade Aumentada
 Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real, ela mantém o usuário no seu ambiente físico e transporta o ambiente virtual para o espaço do usuário, permitindo a interação com o mundo virtual, de maneira mais natural e sem necessidade de treinamento ou adaptação.
 ***
+## Sistemas Similares
+### Vivino
+![Vinino](https://user-images.githubusercontent.com/17688784/41412265-d9e62bf0-6fb5-11e8-93c0-55556ba6e1cb.png)
+O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis.[[Google Play](https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR)]
 
+**Como Funciona:**
+* Tire uma foto do rótulo de qualquer vinho ou carta de vinhos de um restaurante ou pesquise por vinho
+* Instantaneamente, veja classificações, opiniões, média de preço, notas de degustação e harmonização com pratos 
+* Clique para comprar suas garrafas favoritas on-line 
+* Adicione suas opiniões e classificações 
+* Acompanhe facilmente os vinhos que você gosta e descubra novas recomendações
+* Guarde as garrafas que comprar para que você sempre saiba o que tem em sua adega 
+* Nunca escolha uma garrafa de vinho ruim novamente!
+
+ 
+***
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua **procura**, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
 sentido de sua **divulgação**, **avaliação** e **consumo**, bem como promover uma integração social entre seus
@@ -111,7 +126,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/40234363-fb90bb06-5a7c-11e8-9950-9d0b36323188.png)
 
 ### Entidade Relacionamento
-![diagramaer](https://user-images.githubusercontent.com/17688784/40234648-01ddfae0-5a7e-11e8-9b40-0d2f87429365.png)
+![diagramaer](https://user-images.githubusercontent.com/17688784/41413303-137809a8-6fb9-11e8-9f0c-20bdc2f511eb.png)
 
 **Descrição das Tabelas do Banco de Dados**
 1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
