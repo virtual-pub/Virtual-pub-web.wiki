@@ -281,8 +281,8 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td>x</td>
 <td>x</td>
-<td></td>
-<td></td>
+<td>x</td>
+<td>x</td>
 <td></td>
 <td></td>
 <td></td>
@@ -392,7 +392,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 <td> </td>
 <td> </td>
 <td> </td>
-<td>x</td>
+<td> </td>
 <td>x</td>
 <td>x</td>
 <td>x</td>
