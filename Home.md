@@ -410,3 +410,10 @@ x - Tempo estimado para conclusão da etapa
 
 :warning: - Etapa em atraso
 ***
+## Referencial Teórico 
+
+[England 2015] ENGLAND, K. Beer Judge Certification Program 2015 Style Guidelines. Disponível em:[https://www.bjcp.org/docs/2015_Guidelines_Beer.pdf](https://www.bjcp.org/docs/2015_Guidelines_Beer.pdf). Acesso em: 02/03/2015.
+
+[Lecheta 2015] LECHETA, R.R. Web Services RESTFUL. São Paulo: Novatec, 2015.
+
+[Gabardo 2017] GABARDO, A.C. Laravel para Ninjas. São Paulo: Novatec,2017.
