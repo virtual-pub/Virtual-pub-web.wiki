@@ -417,4 +417,4 @@ x - Tempo estimado para conclusão da etapa
 
 [Lecheta 2015] LECHETA, R.R. Web Services RESTFUL. São Paulo: Novatec, 2015.
 
-[Gabardo 2017] GABARDO, A.C. Laravel para Ninjas. São Paulo: Novatec,2017.
+[Gabardo 2017] GABARDO, A.C. Laravel para Ninjas. São Paulo: Novatec, 2017.
