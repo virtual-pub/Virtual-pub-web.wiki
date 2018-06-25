@@ -30,9 +30,13 @@ Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando
 ### Realidade Aumentada
 Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real, ela mantém o usuário no seu ambiente físico e transporta o ambiente virtual para o espaço do usuário, permitindo a interação com o mundo virtual, de maneira mais natural e sem necessidade de treinamento ou adaptação.
 ***
+## Referencial Teórico
+De acordo com o Sindicato Nacional da Industria da Cerveja (SINDICERV), falando em mercado de cerveja, o Brasil perde em volume, para a China, Estados Unidos e Russia".
+
+![Tabela de Índice de volume de cervejas por pais ](https://user-images.githubusercontent.com/17688784/41876567-980ac3a6-78a4-11e8-8711-bb28eba73721.png)
+
 ## Sistemas Similares
 ### Vivino
-![Vinino](https://user-images.githubusercontent.com/17688784/41412265-d9e62bf0-6fb5-11e8-93c0-55556ba6e1cb.png)
 O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis.[[Google Play](https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR)]
 
 **Como Funciona:**
@@ -103,12 +107,12 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * [RF 002] O usuário poderá visualizar publicações de amigos
 * [RF 003] O usuário poderá avaliar e favoritar cervejas
 * [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
-* [RF 005] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma
+* **[RF 005] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma**
 * [RF 006] O usuário poderá visualizar cervejas favoritas
-* [RF 007] O Fabricante da cerveja poderá cadastrar suas cervejas
-* [RF 008] O mantenedor deverá cadastrar cervejas no sistema
+* **[RF 007] O Fabricante da cerveja poderá cadastrar suas cervejas**
+* **[RF 008] O mantenedor deverá cadastrar cervejas no sistema**
 * [RF 009] O mantenedor terá controle sobre a conta do usuário caso uso improprio do sistema
-* [RF 010] O mantenedor deverá cadastrar a imagem do rotulo da cerveja na API Vulforia
+* [RF 010] O mantenedor deverá cadastrar a imagem do rótulo da cerveja na API Vulforia
 * [RF 011] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos
 
 ### Requisitos Não Funcionais
@@ -116,7 +120,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * [RNF 002] O sistema será desenvolvido com o Framework Laravel Para utilização de padrão MVC (model, view, controller)
 * [RNF 003] Será utilizado framework Bootstrap para desenvolvimento da interface
 * [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity
-* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rotulo
+* [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rótulo
 * [RNF 006] O sistema necessitará de internet para comunicação com banco de dados
 * [RNF 006] O banco de dados será desenvolvido em MYSQL
 * [RNF 007] O sistema utilizará uma API para comunicação entre plataformas
