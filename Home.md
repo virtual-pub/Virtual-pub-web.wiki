@@ -10,6 +10,8 @@
  **Orientador:** Prof. Esp. Carlos Vinícius Rasch Alves
 
  **Email:** vbacch@gmail.com
+
+ **Site do Projeto:** https://www.virtualpub.herokuapp.com/
 ***
 ## Resumo
 _Virtual pub_ é uma rede social que **ajuda consumidores** de cervejas artesanais a descobrirem novos **tipos e marcas**, para fins de **conhecimento e consumo**, além de auxiliar os fabricantes no sentido de **divulgar seu produto**.
@@ -41,7 +43,9 @@ Por isso, a ideia de desenvolver uma rede social para que usuários e produtores
 
 ***
 ## Objetivo(s)
+
 Abaixo apresentam-se os objetivos:
+
 ### Geral
 Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando **ferramenta** de reconhecimento de rotulo (em dispositivos moveis) para fins de uma **busca mais dinâmica**, além de utilizar a **comunicação por API** (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em **plataformas diversas**.
 
@@ -80,7 +84,7 @@ Com o desenvolvimento das ferramentas tecnológicas, principalmente aquelas prom
 
 **Figura 2:** Telas do Aplicativo Vivino (Fonte: https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR).
 
-O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis."[[Google Play](https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR)]
+O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis."[Google Play]
 
 **Como Funciona:**
 * Tire uma foto do rótulo de qualquer vinho ou carta de vinhos de um restaurante ou pesquise por vinho
@@ -92,12 +96,16 @@ O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em tod
 * Nunca escolha uma garrafa de vinho ruim novamente!
 ***
 ## Linguagens utilizadas
+
 Seguem abaixo as linguagens utilizadas para desenvolvimento da proposta:
+
 <img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
 <img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
 
 ## Tecnologias utilizadas
+
 Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
+
 **Mysql 8.0 - Banco de Dados**
 <br>
 <a href="https://dev.mysql.com/doc/"><img src="http://www.pngall.com/wp-content/uploads/2016/05/MySQL-Logo.png" alt="MySQL" width="100px" height="75px"/></a>
@@ -116,7 +124,9 @@ Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
 
 ***
 ## Levantamento de Requisitos
+
 abaixo seguem os requisitos funcionais e não funcionais do sistema:
+
 ### Requisitos Funcionais
 * [RF 001] O usuário poderá fazer publicações em seu perfil
 * [RF 002] O usuário poderá visualizar publicações de amigos
