@@ -37,9 +37,9 @@ Realidade Aumentada é a integração de informações virtuais a visualizaçõe
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua **procura**, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
 sentido de sua **divulgação**, **avaliação** e **consumo**, bem como promover uma integração social entre seus
-usuários afim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
+usuários a fim de conhecer novas marcas e expressar suas impressões é de extremo favorecimento para o mercado.
 <br>
-Por isso, a ideia de desenvolver uma rede social para que usuários e produtores tenham **melhor comunicação**, e ainda **prover um aplicativo** com reconhecimento de rotulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz valida e útil nos dias atuais.
+Por isso, a ideia de desenvolver uma rede social para que usuários e produtores tenham **melhor comunicação** e, ainda, **prover um aplicativo** com reconhecimento de rótulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz válida e útil nos dias atuais.
 
 ***
 ## Objetivo(s)
@@ -47,33 +47,33 @@ Por isso, a ideia de desenvolver uma rede social para que usuários e produtores
 Abaixo apresentam-se os objetivos:
 
 ### Geral
-Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando **ferramenta** de reconhecimento de rotulo (em dispositivos moveis) para fins de uma **busca mais dinâmica**, além de utilizar a **comunicação por API** (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em **plataformas diversas**.
+Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando **ferramenta** de reconhecimento de rótulo (em dispositivos móveis) para fins de uma **busca mais dinâmica**, além de utilizar a **comunicação por API** (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em **plataformas diversas**.
 
 ### Específicos
 * Desenvolver Diagrama ER
 * Desenvolver Diagrama de Caso de Uso
-* Analisar as necessidades do usuário;
-* Entender o funcionamento de Redes Sociais;
-* Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_;
-* Desenvolver _CRUD_ do Sistema;
-* Desenvolver interface do usuário;
-* Desenvolver IA para cervejas favoritas;
-* Estudar a linguagem de programação _C#_;
-* Explorar a ferramenta _Unity_;
-* Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rotulo);
-* Desenvolver _API_ Web Service;
-* Desenvolver _App_ com função de reconhecimento de rotulo;
-* Hospedar sistema na web.
+* Analisar as necessidades do usuário
+* Entender o funcionamento de Redes Sociais
+* Estudar autenticação com provedores _OAuth_ usando o _Laravel Socialite_
+* Desenvolver _CRUD_ do Sistema
+* Desenvolver interface do usuário
+* Desenvolver IA para cervejas favoritas
+* Estudar a linguagem de programação _C#_
+* Explorar a ferramenta _Unity_
+* Estudar _API_ de Realidade Aumentada _Vulforia_ (Reconhecimento de Rótulo)
+* Desenvolver _API_ Web Service
+* Desenvolver _App_ com função de reconhecimento de rótulo
+* Hospedar sistema na web
 ***
 ## Referencial Teórico
-De acordo com o Sindicato Nacional da Industria da Cerveja (SINDICERV), falando em mercado de cerveja, o Brasil perde em consumo, para a China, Estados Unidos".
+De acordo com o Sindicato Nacional da Indústria da Cerveja (SINDICERV), falando em mercado de cerveja, o Brasil perde em consumo, para a China e Estados Unidos.
 
 ![image](https://user-images.githubusercontent.com/17688784/41952646-6744614c-79a7-11e8-9f36-efe94baa705c.png)
 
 **Figura 1:** Consumo Total em Milhões de Litros (Fonte: http://www.sebraemercados.com.br/wp-content/uploads/2015/12/2014_05_20_RT_Mar_Agron_Cerveja_pdf.pdf).
 
 ### Investimentos e empregos
-O setor, que emprega mais de 150 mil pessoas, entre postos diretos e indiretos, não pára de investir. Nos últimos cinco anos, as indústrias cervejeiras investiram mais de R$ 3 bilhões, com 10 novas plantas industriais entrando em operação, além de ampliações e modernizações em fábricas já existentes.
+O setor, que emprega mais de 150 mil pessoas, entre postos diretos e indiretos, não pára de investir. Nos últimos cinco anos, as indústrias cervejeiras investiram mais de R$ 3 bilhões, com 10 novas plantas industriais entrando em operação, além de ampliações e modernizações em fábricas já existentes [SINDICERV 2010] .
 
 ### Desenvolvendo um software Social
 Os softwares sociais são programas que funcionam como mediadores sociais e que favorecem a criação de redes de relacionamentos através de espaços onde o usuário pode juntar pessoas do seu círculo de relacionamentos, conhecer outras que compartilhem os mesmos interesses e discutir temas variados, construindo diferentes elos entre os “eus” privado e público. Vale salientar que estes canais de comunicação e seus suportes tecnológicos, embora necessários para o funcionamento das trocas comunicativas, não podem ser confundidos como sendo a própria comunidade virtual. No ramo das redes sociais surgem os softwares sociais que funcionam como um sistema orgânico que reúnem diversas comunidades virtuais [Machado e Tijiboy 2005].
@@ -97,18 +97,18 @@ O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em tod
 ***
 ## Levantamento de Requisitos
 
-abaixo seguem os requisitos funcionais e não funcionais do sistema:
+Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 
 ### Requisitos Funcionais
 * [RF 001] O usuário poderá fazer publicações em seu perfil
 * [RF 002] O usuário poderá visualizar publicações de amigos
 * [RF 003] O usuário poderá avaliar e favoritar cervejas
 * [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
-* **[RF 005] O usuário poderá escanear o rotulo da cerveja para visualizar as informações da mesma**
+* **[RF 005] O usuário poderá escanear o rótulo da cerveja para visualizar as informações da mesma**
 * [RF 006] O usuário poderá visualizar cervejas favoritas
 * **[RF 007] O Fabricante da cerveja poderá cadastrar suas cervejas**
 * **[RF 008] O mantenedor deverá cadastrar cervejas no sistema**
-* [RF 009] O mantenedor terá controle sobre a conta do usuário caso uso improprio do sistema
+* [RF 009] O mantenedor terá controle sobre a conta do usuário caso uso impróprio do sistema
 * [RF 010] O mantenedor deverá cadastrar a imagem do rótulo da cerveja na API Vulforia
 * [RF 011] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos
 
@@ -136,22 +136,22 @@ Abaixo segue a modelagem do diagrama de entidade relacionamento:
 **Figura 4:** Diagrama ER do sistema.
 
 **Descrição das Tabelas do Banco de Dados**
-1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
+1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contém informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
 2. **copo:** A tabela _copo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_. 
 3. **estilo:** A tabela _estilo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_.
 4. **coloracao:** A tabela _coloracao_ contém o campo id, nome e hexadecimal e também faz uma ligação 1:N com a tabela _cerveja_.
-5. **usuario:** Outra tabela principal do sistema, a tabela _usuario_ contem informações importantes para o funcionamento do sistema, tais como: Nome, email, senha, foto, telefone, um campo para uma breve descrição e outro que define se o usuario e ativo ou não. 
-6. **cervejas_favoritas:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contem a chave estrangeira de cada uma das tabelas alem de um campo _favorita_ para definir se a cerveja é ou não favorita.
-7. **avaliacao_cerveja:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contem a chave estrangeira de cada uma das tabelas alem de um campo para o usuário dar nota e outro (_comentario_) para ele comentar sobre a cerveja.
-8. **regra:** A tabela possui os campos id e nome. A tabela regra contem os tipos de usuário do sistema.
+5. **usuario:** Outra tabela principal do sistema, a tabela _usuario_ contém informações importantes para o funcionamento do sistema, tais como: Nome, email, senha, foto, telefone, um campo para uma breve descrição e outro que define se o usuário é ativo ou não. 
+6. **cervejas_favoritas:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contém a chave estrangeira de cada uma das tabelas além de um campo _favorita_ para definir se a cerveja é ou não favorita.
+7. **avaliacao_cerveja:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contém a chave estrangeira de cada uma das tabelas além de um campo para o usuário dar nota e outro (_comentario_) para ele comentar sobre a cerveja.
+8. **regra:** A tabela possui os campos id e nome. A tabela regra contém os tipos de usuário do sistema.
 9. **regra_usuario:** Tabela de ligação N:M entre as tabelas _regra_ e _usuario_ e define qual o tipo do usuário.
 10. **permissao:** Esta tabela possui os campos id e nome e nela são inseridas as permissões do sistema como por exemplo _criar publicação_.
 11. **permissao_regra:** Tabela de ligação N:M entre as tabelas _permissao_ e _regra_ e define o que cada tipo de usuário pode fazer no sistema.
-12. **avaliacao_fabricante:** Tabela de ligação N:M entre a tabela _usuario_ que assim como a tabela _avaliacao_cerveja_ contem um campo para o usuário dar nota e um campo para ele comentar.
+12. **avaliacao_fabricante:** Tabela de ligação N:M entre a tabela _usuario_ que assim como a tabela _avaliacao_cerveja_ contém um campo para o usuário dar nota e um campo para ele comentar.
 13. **amizade:** Tabela de ligação N:M entre a tabela _usuario_ com um campo _amizade_ para definir se tais usuários são amigos.
-14. **publicacao:** Esta tabela contem os campos id, text_area, img e idusuario. A tabela _publicacao_ tem como função fazer o usuário publicar algo na rede social.
-15. **curtida_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _curtida_ que faz com que o usuário possa curtir uma publicação
-16. **comentario_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _comentario_ que faz com que o usuário possa comentar uma publicação
+14. **publicacao:** Esta tabela contém os campos id, text_area, img e idusuario. A tabela _publicacao_ tem como função fazer o usuário publicar algo na rede social.
+15. **curtida_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contém um campo _curtida_ que faz com que o usuário possa curtir uma publicação
+16. **comentario_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contém um campo _comentario_ que faz com que o usuário possa comentar uma publicação
 ***
 ## Linguagens utilizadas
 
@@ -182,7 +182,7 @@ Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
 
 ***
 ## Telas do Sistema
-Abaixo seguem Algumas telas do sistema
+Abaixo seguem algumas telas do sistema
 ### Perfil do Usuário
 
 Na tela de perfil do usuário, serão mostradas informações sobre o usuário e suas publicação.
@@ -209,7 +209,7 @@ Na tela de perfil do fabricante, serão mostradas informações sobre ele, suas 
 
 ### Perfil da Cerveja
 
-Na tela de perfil da, serão mostradas informações sobre ela.
+Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 
 ![image](https://user-images.githubusercontent.com/17688784/41955214-888fd5e4-79b5-11e8-9c77-f6bb5065f1cd.png)
 
@@ -443,7 +443,7 @@ Na tela de perfil da, serão mostradas informações sobre ela.
 </tr>
 <tr>
 <td> </td>
-<td> Escrever Relatorio</td>
+<td> Escrever Relatório</td>
 <td>x</td>
 <td>x</td>
 <td>x</td>
