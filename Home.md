@@ -94,33 +94,6 @@ O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em tod
 * Acompanhe facilmente os vinhos que você gosta e descubra novas recomendações
 * Guarde as garrafas que comprar para que você sempre saiba o que tem em sua adega 
 * Nunca escolha uma garrafa de vinho ruim novamente!
-***
-## Linguagens utilizadas
-
-Seguem abaixo as linguagens utilizadas para desenvolvimento da proposta:
-
-<img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
-<img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
-
-## Tecnologias utilizadas
-
-Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
-
-**Mysql 8.0 - Banco de Dados**
-<br>
-<a href="https://dev.mysql.com/doc/"><img src="http://www.pngall.com/wp-content/uploads/2016/05/MySQL-Logo.png" alt="MySQL" width="100px" height="75px"/></a>
-
-**Laravel 5.6 - Framework PHP**
-<br>
-<a href="https://laravel.com/docs/5.6"><img src="https://github.com/laravel/art/blob/master/Laravel-l-slant.svg" alt="Laravel 5.6" width="100px" height="75px"/></a>
-
-**Unity 2017.2 - IDE**
-<br>
-<a href="https://unity3d.com/pt/learn/tutorials"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Unity_Technologies_logo.svg/2000px-Unity_Technologies_logo.svg.png" alt="Unity" width="100px" height="45px"/></a>
-
-**Vuforia - API de Realidade Aumentada**
-<br>
-<a href="https://www.vuforia.com/"><img src="https://cms-assets.tutsplus.com/uploads/users/34/posts/27693/preview_image/vuforia.jpg" alt="Vuforia" width="100px" height="75px"/></a>
 
 ***
 ## Levantamento de Requisitos
@@ -181,6 +154,68 @@ Abaixo segue a modelagem do diagrama de entidade relacionamento:
 15. **curtida_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _curtida_ que faz com que o usuário possa curtir uma publicação
 16. **comentario_publicacao:** Tabela de ligação N:M entre as tabelas _usuario_ e _publicacao_, esta tabela contem um campo _comentario_ que faz com que o usuário possa comentar uma publicação
 ***
+## Linguagens utilizadas
+
+Seguem abaixo as linguagens utilizadas para desenvolvimento da proposta:
+
+<img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
+<img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
+
+## Tecnologias utilizadas
+
+Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
+
+**Mysql 8.0 - Banco de Dados**
+<br>
+<a href="https://dev.mysql.com/doc/"><img src="http://www.pngall.com/wp-content/uploads/2016/05/MySQL-Logo.png" alt="MySQL" width="100px" height="75px"/></a>
+
+**Laravel 5.6 - Framework PHP**
+<br>
+<a href="https://laravel.com/docs/5.6"><img src="https://github.com/laravel/art/blob/master/Laravel-l-slant.svg" alt="Laravel 5.6" width="100px" height="75px"/></a>
+
+**Unity 2017.2 - IDE**
+<br>
+<a href="https://unity3d.com/pt/learn/tutorials"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Unity_Technologies_logo.svg/2000px-Unity_Technologies_logo.svg.png" alt="Unity" width="100px" height="45px"/></a>
+
+**Vuforia - API de Realidade Aumentada**
+<br>
+<a href="https://www.vuforia.com/"><img src="https://cms-assets.tutsplus.com/uploads/users/34/posts/27693/preview_image/vuforia.jpg" alt="Vuforia" width="100px" height="75px"/></a>
+
+***
+## Telas do Sistema
+Abaixo seguem Algumas telas do sistema
+### Perfil do Usuário
+
+Na tela de perfil do usuário, serão mostradas informações sobre o usuário e suas publicação.
+
+![image](https://user-images.githubusercontent.com/17688784/41953960-fa9ccd42-79ae-11e8-9241-c9b61b244662.png)
+
+**Figura 5:** Tela de Perfil do Usuário.
+
+### Lista de cervejas do Fabricante
+
+Nessa tela , serão mostradas informações das cervejas do fabricante e ações que ele pode tomar.
+
+![image](https://user-images.githubusercontent.com/17688784/41954235-a50a2c10-79b0-11e8-9e04-2e07160c5e7b.png)
+
+**Figura 5:** Tela da Lista de Cervejas do Fabricante.
+
+### Perfil do Fabricante
+
+Na tela de perfil do fabricante, serão mostradas informações sobre ele, suas publicação e sua lista de cervejas cadastradas.
+
+![image](https://user-images.githubusercontent.com/17688784/41954355-4ca5d4ce-79b1-11e8-8f00-3a478d5ea36b.png)
+
+**Figura 6:** Tela de perfil do Fabricante.
+
+### Perfil da Cerveja
+
+Na tela de perfil da, serão mostradas informações sobre ela.
+
+![image](https://user-images.githubusercontent.com/17688784/41955067-d4a93fca-79b4-11e8-8890-4a07f817e707.png)
+
+**Figura 7:** Tela de perfil da cerveja.
+
 ## Cronograma
 <table>
 <tr>
