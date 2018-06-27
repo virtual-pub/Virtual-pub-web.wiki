@@ -14,41 +14,23 @@
 ## Resumo
 _Virtual pub_ é uma rede social que **ajuda consumidores** de cervejas artesanais a descobrirem novos **tipos e marcas**, para fins de **conhecimento e consumo**, além de auxiliar os fabricantes no sentido de **divulgar seu produto**.
 
+***
 ## Introdução
 ### Redes Sociais
 Redes sociais "virtuais" são websites que permitem compartilhar dados e informações.
 
 As redes sociais podem contribuir para a mobilização dos saberes,
 o reconhecimento das diferentes identidades e a articulação dos pensamentos que
-compõem a coletividade. [[Machade e Tijiboy](http://www.anpad.org.br/admin/pdf/2013_EnANPAD_EOR200.pdf) 2005]
+compõem a coletividade. [Machado e Tijiboy 2005]
 
 ### Cervejas Artesanais
 Cervejas artesanais são aquelas não industrializadas, produzidas em baixa escala, utilizando-se de matéria-prima natural. 
 
-Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [[Brejas](http://www.brejas.com.br/cervejas-artesanais.shtml) 2015]
+Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [Brejas 2015]
 
 ### Realidade Aumentada
 Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real, ela mantém o usuário no seu ambiente físico e transporta o ambiente virtual para o espaço do usuário, permitindo a interação com o mundo virtual, de maneira mais natural e sem necessidade de treinamento ou adaptação.
-***
-## Referencial Teórico
-De acordo com o Sindicato Nacional da Industria da Cerveja (SINDICERV), falando em mercado de cerveja, o Brasil perde em volume, para a China, Estados Unidos e Russia".
 
-![Tabela de Índice de volume de cervejas por pais ](https://user-images.githubusercontent.com/17688784/41876567-980ac3a6-78a4-11e8-8711-bb28eba73721.png)
-
-## Sistemas Similares
-### Vivino
-O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis.[[Google Play](https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR)]
-
-**Como Funciona:**
-* Tire uma foto do rótulo de qualquer vinho ou carta de vinhos de um restaurante ou pesquise por vinho
-* Instantaneamente, veja classificações, opiniões, média de preço, notas de degustação e harmonização com pratos 
-* Clique para comprar suas garrafas favoritas on-line 
-* Adicione suas opiniões e classificações 
-* Acompanhe facilmente os vinhos que você gosta e descubra novas recomendações
-* Guarde as garrafas que comprar para que você sempre saiba o que tem em sua adega 
-* Nunca escolha uma garrafa de vinho ruim novamente!
-
- 
 ***
 ## Motivação
 Com o aumento de produção e consumo de cervejas artesanais bem como a sua **procura**, prover uma ferramenta que possa auxiliar tanto os consumidores quanto os produtores, no
@@ -57,8 +39,9 @@ usuários afim de conhecer novas marcas e expressar suas impressões é de extre
 <br>
 Por isso, a ideia de desenvolver uma rede social para que usuários e produtores tenham **melhor comunicação**, e ainda **prover um aplicativo** com reconhecimento de rotulo, para ajudar os usuários de forma rápida e eficaz a conhecer o produto se faz valida e útil nos dias atuais.
 
-
+***
 ## Objetivo(s)
+Abaixo apresentam-se os objetivos:
 ### Geral
 Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando **ferramenta** de reconhecimento de rotulo (em dispositivos moveis) para fins de uma **busca mais dinâmica**, além de utilizar a **comunicação por API** (Interface de Programação de Aplicativos) com o objetivo de utilizar o sistema em **plataformas diversas**.
 
@@ -78,11 +61,43 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * Desenvolver _App_ com função de reconhecimento de rotulo;
 * Hospedar sistema na web.
 ***
+## Referencial Teórico
+De acordo com o Sindicato Nacional da Industria da Cerveja (SINDICERV), falando em mercado de cerveja, o Brasil perde em consumo, para a China, Estados Unidos".
+
+![image](https://user-images.githubusercontent.com/17688784/41952646-6744614c-79a7-11e8-9f36-efe94baa705c.png)
+
+**Figura 1:** Consumo Total em Milhões de Litros (Fonte: http://www.sebraemercados.com.br/wp-content/uploads/2015/12/2014_05_20_RT_Mar_Agron_Cerveja_pdf.pdf).
+
+### Investimentos e empregos
+O setor, que emprega mais de 150 mil pessoas, entre postos diretos e indiretos, não pára de investir. Nos últimos cinco anos, as indústrias cervejeiras investiram mais de R$ 3 bilhões, com 10 novas plantas industriais entrando em operação, além de ampliações e modernizações em fábricas já existentes.
+
+### Desenvolvimento das Redes Sociais
+Com o desenvolvimento das ferramentas tecnológicas, principalmente aquelas promovidas pelo advento da Internet, emergem em nossa sociedade novas formas de relação, comunicação e organização das atividades humanas, entre elas, merecem destaque o estudo de redes sociais virtuais.[Machado e Tijiboy 2005]
+
+## Sistemas Similares
+### Vivino
+![image](https://user-images.githubusercontent.com/17688784/41953192-a4953744-79aa-11e8-9f20-aeb237023a44.png)
+
+**Figura 2:** Telas do Aplicativo Vivino (Fonte: https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR).
+
+O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis."[[Google Play](https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR)]
+
+**Como Funciona:**
+* Tire uma foto do rótulo de qualquer vinho ou carta de vinhos de um restaurante ou pesquise por vinho
+* Instantaneamente, veja classificações, opiniões, média de preço, notas de degustação e harmonização com pratos 
+* Clique para comprar suas garrafas favoritas on-line 
+* Adicione suas opiniões e classificações 
+* Acompanhe facilmente os vinhos que você gosta e descubra novas recomendações
+* Guarde as garrafas que comprar para que você sempre saiba o que tem em sua adega 
+* Nunca escolha uma garrafa de vinho ruim novamente!
+***
 ## Linguagens utilizadas
+Seguem abaixo as linguagens utilizadas para desenvolvimento da proposta:
 <img src="http://php.net//images/logos/new-php-logo.svg" alt="PHP" width="100px" height="75px"/>
 <img src="https://seeklogo.com/images/C/csharp-logo-58C6C6F67A-seeklogo.com.png" alt="C#" width="75px" height="75px"/>
 
 ## Tecnologias utilizadas
+Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
 **Mysql 8.0 - Banco de Dados**
 <br>
 <a href="https://dev.mysql.com/doc/"><img src="http://www.pngall.com/wp-content/uploads/2016/05/MySQL-Logo.png" alt="MySQL" width="100px" height="75px"/></a>
@@ -101,7 +116,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 
 ***
 ## Levantamento de Requisitos
-
+abaixo seguem os requisitos funcionais e não funcionais do sistema:
 ### Requisitos Funcionais
 * [RF 001] O usuário poderá fazer publicações em seu perfil
 * [RF 002] O usuário poderá visualizar publicações de amigos
@@ -127,10 +142,16 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 ***
 ## Diagramas
 ### Caso de Uso
+Abaixo segue a modelagem do diagrama de caso de uso:
 ![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/40234363-fb90bb06-5a7c-11e8-9950-9d0b36323188.png)
 
+**Figura 3:** Diagrama de caso de uso do sistema.
+
 ### Entidade Relacionamento
+Abaixo segue a modelagem do diagrama de entidade relacionamento:
 ![Diagrama ER](https://user-images.githubusercontent.com/17688784/41414108-7d541f40-6fbb-11e8-86eb-2eda22c14a8a.png)
+
+**Figura 4:** Diagrama ER do sistema.
 
 **Descrição das Tabelas do Banco de Dados**
 1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contem informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
@@ -426,3 +447,5 @@ x - Tempo estimado para conclusão da etapa
 [Gabardo 2017] GABARDO, A.C. Laravel para Ninjas. São Paulo: Novatec, 2017.
 
 [Machado e Tijiboy 2005] . MACHADO, J.R; TIJIBOY, A.V. Redes Sociais Virtuais: um espaço para efetivação da aprendizagem cooperativa. Renote, 2005.
+
+``
