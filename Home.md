@@ -212,7 +212,7 @@ Na tela de perfil do fabricante, serão mostradas informações sobre ele, suas 
 
 Na tela de perfil da, serão mostradas informações sobre ela.
 
-![image](https://user-images.githubusercontent.com/17688784/41955067-d4a93fca-79b4-11e8-8890-4a07f817e707.png)
+![image](https://user-images.githubusercontent.com/17688784/41955214-888fd5e4-79b5-11e8-9c77-f6bb5065f1cd.png)
 
 **Figura 7:** Tela de perfil da cerveja.
 
