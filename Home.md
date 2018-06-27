@@ -23,12 +23,12 @@ Redes sociais "virtuais" são websites que permitem compartilhar dados e informa
 
 As redes sociais podem contribuir para a mobilização dos saberes,
 o reconhecimento das diferentes identidades e a articulação dos pensamentos que
-compõem a coletividade. [Machado e Tijiboy 2005]
+compõem a coletividade [Machado e Tijiboy 2005].
 
 ### Cervejas Artesanais
 Cervejas artesanais são aquelas não industrializadas, produzidas em baixa escala, utilizando-se de matéria-prima natural. 
 
-Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos. [Brejas 2015]
+Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos [Brejas 2015].
 
 ### Realidade Aumentada
 Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real, ela mantém o usuário no seu ambiente físico e transporta o ambiente virtual para o espaço do usuário, permitindo a interação com o mundo virtual, de maneira mais natural e sem necessidade de treinamento ou adaptação.
@@ -75,16 +75,15 @@ De acordo com o Sindicato Nacional da Industria da Cerveja (SINDICERV), falando 
 ### Investimentos e empregos
 O setor, que emprega mais de 150 mil pessoas, entre postos diretos e indiretos, não pára de investir. Nos últimos cinco anos, as indústrias cervejeiras investiram mais de R$ 3 bilhões, com 10 novas plantas industriais entrando em operação, além de ampliações e modernizações em fábricas já existentes.
 
-### Desenvolvimento das Redes Sociais
-Com o desenvolvimento das ferramentas tecnológicas, principalmente aquelas promovidas pelo advento da Internet, emergem em nossa sociedade novas formas de relação, comunicação e organização das atividades humanas, entre elas, merecem destaque o estudo de redes sociais virtuais.[Machado e Tijiboy 2005]
-
+### Desenvolvendo um software Social
+Os softwares sociais são programas que funcionam como mediadores sociais e que favorecem a criação de redes de relacionamentos através de espaços onde o usuário pode juntar pessoas do seu círculo de relacionamentos, conhecer outras que compartilhem os mesmos interesses e discutir temas variados, construindo diferentes elos entre os “eus” privado e público. Vale salientar que estes canais de comunicação e seus suportes tecnológicos, embora necessários para o funcionamento das trocas comunicativas, não podem ser confundidos como sendo a própria comunidade virtual. No ramo das redes sociais surgem os softwares sociais que funcionam como um sistema orgânico que reúnem diversas comunidades virtuais [Machado e Tijiboy 2005].
 ## Sistemas Similares
 ### Vivino
 ![image](https://user-images.githubusercontent.com/17688784/41953192-a4953744-79aa-11e8-9f20-aeb237023a44.png)
 
 **Figura 2:** Telas do Aplicativo Vivino (Fonte: https://play.google.com/store/apps/details?id=vivino.web.app&hl=pt_BR).
 
-O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis."[Google Play]
+O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em todas as partes nunca precisam beber um vinho ruim novamente. Com 19 milhões de usuários, o Vivino é a maior comunidade de vinhos do mundo e o aplicativo de vinhos mais baixado, tornando a descoberta de vinhos divertida, acessível e fácil de entender para apreciadores de vinho de todos os níveis" [Google Play].
 
 **Como Funciona:**
 * Tire uma foto do rótulo de qualquer vinho ou carta de vinhos de um restaurante ou pesquise por vinho
@@ -481,7 +480,7 @@ x - Tempo estimado para conclusão da etapa
 :warning: - Etapa em atraso
 ***
 ## Referências 
-
+[Brejas 2015] Brejas. Cerveja Artesanal: entenda o que são as cervejas artesanais. Disponível em: [http://www.brejas.com.br/cervejas-artesanais.shtml](http://www.brejas.com.br/cervejas-artesanais.shtml). Acesso em: 03/03/2015
 [England 2015] ENGLAND, K. Beer Judge Certification Program 2015 Style Guidelines. Disponível em: 
  [https://www.bjcp.org/docs/2015_Guidelines_Beer.pdf](https://www.bjcp.org/docs/2015_Guidelines_Beer.pdf). Acesso em: 02/03/2015.
 
