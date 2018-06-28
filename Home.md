@@ -480,16 +480,15 @@ x - Tempo estimado para conclusão da etapa
 :warning: - Etapa em atraso
 ***
 ## Referências 
-[Brejas 2015] Brejas. Cerveja Artesanal: entenda o que são as cervejas artesanais. Disponível em: [http://www.brejas.com.br/cervejas-artesanais.shtml](http://www.brejas.com.br/cervejas-artesanais.shtml). Acesso em: 03/03/2015
+[Brejas 2015] Brejas. Cerveja Artesanal: entenda o que são as cervejas artesanais. Disponível em: [http://www.brejas.com.br/cervejas-artesanais.shtml](http://www.brejas.com.br/cervejas-artesanais.shtml). Acesso em: 03/03/2015.
+
 [England 2015] ENGLAND, K. Beer Judge Certification Program 2015 Style Guidelines. Disponível em: 
  [https://www.bjcp.org/docs/2015_Guidelines_Beer.pdf](https://www.bjcp.org/docs/2015_Guidelines_Beer.pdf). Acesso em: 02/03/2015.
 
-[VIVINO 2018] Vivino. About Vivino. Disponível em: [https://www.vivino.com/about](https://www.vivino.com/about). Acesso em: 03/03/2018.
+[Gabardo 2017] GABARDO, A.C. Laravel para Ninjas. São Paulo: Novatec, 2017.
 
 [Lecheta 2015] LECHETA, R.R. Web Services RESTFUL. São Paulo: Novatec, 2015.
 
-[Gabardo 2017] GABARDO, A.C. Laravel para Ninjas. São Paulo: Novatec, 2017.
-
 [Machado e Tijiboy 2005] . MACHADO, J.R; TIJIBOY, A.V. Redes Sociais Virtuais: um espaço para efetivação da aprendizagem cooperativa. Renote, 2005.
 
-``
+[VIVINO 2018] Vivino. About Vivino. Disponível em: [https://www.vivino.com/about](https://www.vivino.com/about). Acesso em: 03/03/2018.
