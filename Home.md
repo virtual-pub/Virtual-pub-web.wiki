@@ -119,8 +119,8 @@ Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 * [RNF 004] O aplicativo será desenvolvido na linguagem C# utilizando a game engine Unity
 * [RNF 005] O aplicativo utilizará a API Vulforia para reconhecimento de rótulo
 * [RNF 006] O sistema necessitará de internet para comunicação com banco de dados
-* [RNF 006] O banco de dados será desenvolvido em MYSQL
-* [RNF 007] O sistema utilizará uma API para comunicação entre plataformas
+* [RNF 007] O banco de dados será desenvolvido em MYSQL
+* [RNF 008] O sistema utilizará uma API para comunicação entre plataformas
 ***
 ## Diagramas
 ### Caso de Uso
