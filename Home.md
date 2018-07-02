@@ -131,7 +131,7 @@ Abaixo segue a modelagem do diagrama de caso de uso:
 
 ### Entidade Relacionamento
 Abaixo segue a modelagem do diagrama de entidade relacionamento:
-![Diagrama ER](https://user-images.githubusercontent.com/17688784/41414108-7d541f40-6fbb-11e8-86eb-2eda22c14a8a.png)
+![Diagrama ER](https://user-images.githubusercontent.com/17688784/42141474-dbcada9c-7d7f-11e8-955e-b5c857772009.png)
 
 **Figura 4:** Diagrama ER do sistema.
 
@@ -140,7 +140,7 @@ Abaixo segue a modelagem do diagrama de entidade relacionamento:
 2. **copo:** A tabela _copo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_. 
 3. **estilo:** A tabela _estilo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_.
 4. **coloracao:** A tabela _coloracao_ contém o campo id, nome e hexadecimal e também faz uma ligação 1:N com a tabela _cerveja_.
-5. **usuario:** Outra tabela principal do sistema, a tabela _usuario_ contém informações importantes para o funcionamento do sistema, tais como: Nome, email, senha, foto, telefone, um campo para uma breve descrição e outro que define se o usuário é ativo ou não. 
+5. **usuario:** Outra tabela principal do sistema, a tabela _usuario_ contém informações importantes para o funcionamento do sistema, tais como: Nome, email, senha, foto, website, um campo para uma breve descrição e outro que define se o usuário é ativo ou não. 
 6. **cervejas_favoritas:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contém a chave estrangeira de cada uma das tabelas além de um campo _favorita_ para definir se a cerveja é ou não favorita.
 7. **avaliacao_cerveja:** Tabela de ligação N:M entre _cerveja_ e _usuario_, ela contém a chave estrangeira de cada uma das tabelas além de um campo para o usuário dar nota e outro (_comentario_) para ele comentar sobre a cerveja.
 8. **regra:** A tabela possui os campos id e nome. A tabela regra contém os tipos de usuário do sistema.
