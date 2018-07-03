@@ -415,7 +415,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 </tr> 
 <tr>
 <td> </td>
-<td> Desenvolver App com função de reconhecimento de rotulo</td>
+<td> Desenvolver App com função de reconhecimento de rótulo</td>
 <td> </td>
 <td> </td>
 <td> </td>
