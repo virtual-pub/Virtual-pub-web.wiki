@@ -66,16 +66,7 @@ Criar uma Rede Social de **compartilhamento** de cervejas artesanais, utilizando
 * Hospedar sistema na web
 ***
 ## Referencial Teórico
-De acordo com o Sindicato Nacional da Indústria da Cerveja (SINDICERV), falando em mercado de cerveja, o Brasil perde em consumo, para a China e Estados Unidos.
-
-![image](https://user-images.githubusercontent.com/17688784/41952646-6744614c-79a7-11e8-9f36-efe94baa705c.png)
-
-**Figura 1:** Consumo Total em Milhões de Litros (Fonte: http://www.sebraemercados.com.br/wp-content/uploads/2015/12/2014_05_20_RT_Mar_Agron_Cerveja_pdf.pdf).
-
-### Investimentos e empregos
-O setor, que emprega mais de 150 mil pessoas, entre postos diretos e indiretos, não pára de investir. Nos últimos cinco anos, as indústrias cervejeiras investiram mais de R$ 3 bilhões, com 10 novas plantas industriais entrando em operação, além de ampliações e modernizações em fábricas já existentes [SINDICERV 2010] .
-
-### Desenvolvendo um software Social
+### Software Social
 Os softwares sociais são programas que funcionam como mediadores sociais e que favorecem a criação de redes de relacionamentos através de espaços onde o usuário pode juntar pessoas do seu círculo de relacionamentos, conhecer outras que compartilhem os mesmos interesses e discutir temas variados, construindo diferentes elos entre os “eus” privado e público. Vale salientar que estes canais de comunicação e seus suportes tecnológicos, embora necessários para o funcionamento das trocas comunicativas, não podem ser confundidos como sendo a própria comunidade virtual. No ramo das redes sociais surgem os softwares sociais que funcionam como um sistema orgânico que reúnem diversas comunidades virtuais [Machado e Tijiboy 2005].
 ## Sistemas Similares
 ### Vivino
