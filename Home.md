@@ -416,7 +416,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td></td>
 </tr>
 <tr>
 <td>:heavy_check_mark:</td>
