@@ -225,7 +225,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <tr>
 <td>:heavy_check_mark:</td>
 <td>Desenvolver Diagrama ER </td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td></td>
 <td></td>
 <td></td>
@@ -240,7 +240,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <tr>
 <td>:heavy_check_mark:</td>
 <td>Desenvolver Diagrama de Caso de Uso </td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td></td>
 <td></td>
 <td></td>
@@ -258,17 +258,17 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 </tr>
 <tr>
 <td>:heavy_check_mark:</td>
 <td>Entender o funcionamento de Redes Sociais </td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -283,7 +283,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>Estudar autenticação com provedores OAuth usando o Laravel Socialite </td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -298,7 +298,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td></td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -315,9 +315,9 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 </tr>
 <tr>
@@ -343,9 +343,9 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td></td>
-<td></td>
-<td></td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
 <td> </td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -367,7 +367,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>Explorar a ferramenta Unity</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -383,7 +383,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -399,7 +399,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 <td> </td>
 <td> </td>
@@ -415,8 +415,8 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td> </td>
-<td> </td>
+<td>x</td>
+<td>x</td>
 </tr>
 <tr>
 <td>:heavy_check_mark:</td>
@@ -424,7 +424,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td></td>
 <td></td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td></td>
 <td></td>
 <td></td>
@@ -438,7 +438,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td></td>
 <td></td>
 <td></td>
