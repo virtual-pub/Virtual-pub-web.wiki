@@ -28,7 +28,7 @@ compõem a coletividade [Machado e Tijiboy 2005].
 ### Cervejas Artesanais
 Cervejas artesanais são aquelas não industrializadas, produzidas em baixa escala, utilizando-se de matéria-prima natural. 
 
-Várias micro-cervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos [Brejas 2015].
+Várias microcervejarias, mesmo utilizando equipamentos modernos e engarrafando suas produções, ainda assim são consideradas como cervejarias artesanais pelo cuidado que têm com sua produção, indo desde os ingredientes básicos da cerveja, passando pela receita de preparo e chegando até aos conservantes finais, que devem ser naturais e não químicos [Brejas 2015].
 
 ### Realidade Aumentada
 Realidade Aumentada é a integração de informações virtuais a visualizações do mundo real, ela mantém o usuário no seu ambiente físico e transporta o ambiente virtual para o espaço do usuário, permitindo a interação com o mundo virtual, de maneira mais natural e sem necessidade de treinamento ou adaptação.
@@ -93,7 +93,7 @@ Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 ### Requisitos Funcionais
 * [RF 001] O usuário poderá fazer publicações em seu perfil
 * [RF 002] O usuário poderá visualizar publicações de amigos
-* [RF 003] O usuário poderá avaliar e favoritar cervejas
+* [RF 003] O usuário poderá avaliar e "favoritar" cervejas
 * [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
 * **[RF 005] O usuário poderá escanear o rótulo da cerveja para visualizar as informações da mesma**
 * [RF 006] O usuário poderá visualizar cervejas favoritas
@@ -127,7 +127,7 @@ Abaixo segue a modelagem do diagrama de entidade relacionamento:
 **Figura 4:** Diagrama ER do sistema.
 
 **Descrição das Tabelas do Banco de Dados**
-1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contém informações importantes sobre a cerveja, como o nome, a descrição,teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
+1. **cerveja:** Uma das principais tabelas do sistema, A Tabela cerveja contém informações importantes sobre a cerveja, como o nome, a descrição, teor alcoólico, nível de amargor e volume. Também apresenta tipo de copo, coloração, estilo e fabricante (representados pelos identificadores de suas tabelas).
 2. **copo:** A tabela _copo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_. 
 3. **estilo:** A tabela _estilo_ contém o campo id e nome e faz uma ligação 1:N com a tabela _cerveja_.
 4. **coloracao:** A tabela _coloracao_ contém o campo id, nome e hexadecimal e também faz uma ligação 1:N com a tabela _cerveja_.
@@ -176,7 +176,7 @@ Seguem abaixo as tecnologias utilizadas para desenvolvimento da proposta:
 Abaixo seguem algumas telas do sistema
 ### Perfil do Usuário
 
-Na tela de perfil do usuário, serão mostradas informações sobre o usuário e suas publicação.
+Na tela de perfil do usuário, serão mostradas informações sobre o usuário e suas publicações.
 
 ![image](https://user-images.githubusercontent.com/17688784/41953960-fa9ccd42-79ae-11e8-9241-c9b61b244662.png)
 
@@ -184,7 +184,7 @@ Na tela de perfil do usuário, serão mostradas informações sobre o usuário e
 
 ### Lista de cervejas do Fabricante
 
-Nessa tela , serão mostradas informações das cervejas do fabricante e ações que ele pode tomar.
+Nessa tela, serão mostradas informações das cervejas do fabricante e ações que ele pode tomar.
 
 ![image](https://user-images.githubusercontent.com/17688784/41954235-a50a2c10-79b0-11e8-9e04-2e07160c5e7b.png)
 
@@ -192,7 +192,7 @@ Nessa tela , serão mostradas informações das cervejas do fabricante e ações
 
 ### Perfil do Fabricante
 
-Na tela de perfil do fabricante, serão mostradas informações sobre ele, suas publicação e sua lista de cervejas cadastradas.
+Na tela de perfil do fabricante, serão mostradas informações sobre ele, suas publicações e sua lista de cervejas cadastradas.
 
 ![image](https://user-images.githubusercontent.com/17688784/41954355-4ca5d4ce-79b1-11e8-8f00-3a478d5ea36b.png)
 
