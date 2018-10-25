@@ -93,10 +93,10 @@ Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 ### Requisitos Funcionais
 * **[RF 001] O usuário poderá fazer publicações em seu perfil**
 * **[RF 002] O usuário poderá visualizar publicações de amigos**
-* [RF 003] O usuário poderá avaliar e "favoritar" cervejas
-* [RF 004] O usuário poderá curtir, compartilhar e comentar publicações
+* **[RF 003] O usuário poderá avaliar e "favoritar" cervejas**
+* **[RF 004] O usuário poderá curtir e comentar publicações**
 * **[RF 005] O usuário poderá escanear o rótulo da cerveja para visualizar as informações da mesma**
-* [RF 006] O usuário poderá visualizar cervejas favoritas
+* **[RF 006] O usuário poderá visualizar cervejas favoritas**
 * **[RF 007] O Fabricante da cerveja poderá cadastrar suas cervejas**
 * **[RF 008] O mantenedor deverá cadastrar cervejas no sistema**
 * **[RF 009] O mantenedor terá controle sobre a conta do usuário caso uso impróprio do sistema**
