@@ -86,6 +86,20 @@ O Vivino elimina a dúvida sobre vinhos para que os apreciadores de vinho em tod
 * Nunca escolha uma garrafa de vinho ruim novamente!
 
 ***
+### UNTAPPD
+![Untappd](https://untappd.akamaized.net/blog-assets/blog_venue.jpg)
+
+**Figura 2:** Telas do Aplicativo UNTAPPD(Fonte: https://untappd.akamaized.net/blog-assets/blog_venue.jpg).
+
+Há alguns anos atrás, surgiu o Untappd, a primeira rede social para amantes de cervejas.
+Foi criado nos Estados Unidos, um dos mais importantes mercados de cervejas artesanais no mundo. Mais especificamente na Califórnia, onde hoje existem em torno de 650 cervejarias artesanais.
+São diversos estilos produzidos e, entre as centenas de milhares de rótulos, surgiu a necessidade de ter um “arquivo pessoal” para registrar todas as belezinhas que são degustadas. Assim nasceu o Untappd.
+O app é grátis, muito fácil de cadastrar (pode acessar com sua conta do Facebook) e tem diversas ferramentas além de apenas registrar as cervejas.
+É possível registrar cervejas do mundo inteiro, e quando uma relíquia não é encontrada no banco de dados, é possível criar o avatar da mesma para registrar.
+
+### Comparativos
+O grande diferencial do Virtualpub em relação ao Vivino, é a questão da rede social que envolve o app pois se baseia nos cadastros dos usuários e não ao cadastro feito pelos próprios funcionários. Em relação ao UNTAPPD, a diferença está na comunicação entre fabricante e cliente, além das avaliações, curtidas e comentários entre eles. 
+
 ## Levantamento de Requisitos
 
 Abaixo seguem os requisitos funcionais e não funcionais do sistema:
