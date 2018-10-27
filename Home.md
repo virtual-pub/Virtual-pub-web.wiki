@@ -405,7 +405,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td> </td>
 </tr> 
 <tr>
-<td></td>
+<td>:heavy_check_mark:</td>
 <td> Desenvolver App com função de reconhecimento de rótulo</td>
 <td> </td>
 <td> </td>
@@ -415,7 +415,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td></td>
 </tr>
 <tr>
