@@ -265,7 +265,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td> </td>
 <td> </td>
 </tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>Analisar as necessidades do usuário </td>
 <td>x</td>
 <td>x</td>
@@ -275,7 +275,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 </tr>
 <tr>
@@ -321,7 +321,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td> </td>
 </tr>
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>Desenvolver interface do usuário</td>
 <td> </td>
 <td>x</td>
@@ -331,11 +331,11 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 </tr>
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>Desenvolver IA para cervejas favoritas</td>
 <td> </td>
 <td> </td>
@@ -345,11 +345,11 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 </tr>
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td>estudar sobre Inteligência Artificial</td>
 <td> </td>
 <td> </td>
@@ -359,7 +359,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 </tr>
 <tr>
@@ -461,7 +461,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td> </td>
 </tr>
 <tr>
-<td> </td>
+<td>:heavy_check_mark:</td>
 <td> Escrever Artigo</td>
 <td> </td>
 <td> </td>
@@ -471,7 +471,7 @@ Na tela de perfil da cerveja, serão mostradas informações sobre ela.
 <td>x</td>
 <td>x</td>
 <td>x</td>
-<td>x</td>
+<td>:heavy_check_mark:</td>
 <td> </td>
 </tr>
 </table>
