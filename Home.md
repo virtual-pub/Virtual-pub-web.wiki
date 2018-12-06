@@ -115,7 +115,7 @@ Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 * **[RF 008] O mantenedor deverá cadastrar cervejas no sistema**
 * **[RF 009] O mantenedor terá controle sobre a conta do usuário caso uso impróprio do sistema**
 * **[RF 010] O mantenedor deverá cadastrar a imagem do rótulo da cerveja na API Vulforia**
-* [RF 011] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos
+* **[RF 011] O sistema deverá mostrar ao usuário cervejas que de acordo com sua lista de favoritos**
 
 ### Requisitos Não Funcionais
 * [RNF 001] Para desenvolvimento WEB o projeto utilizará a linguagem de programação PHP
@@ -130,7 +130,8 @@ Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 ## Diagramas
 ### Caso de Uso
 Abaixo segue a modelagem do diagrama de caso de uso:
-![usecase](https://user-images.githubusercontent.com/17688784/49567673-8a9d6380-f915-11e8-9ab7-2cb2c27b05d5.png)
+![diagrama_caso_uso](https://user-images.githubusercontent.com/17688784/49582311-c9461480-f93b-11e8-8c28-d035256fc1bc.png)
+
 
 **Figura 3:** Diagrama de caso de uso do sistema.
 
