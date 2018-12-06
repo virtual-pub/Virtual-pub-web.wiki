@@ -130,13 +130,13 @@ Abaixo seguem os requisitos funcionais e não funcionais do sistema:
 ## Diagramas
 ### Caso de Uso
 Abaixo segue a modelagem do diagrama de caso de uso:
-![Diagrama de Caso de Uso](https://user-images.githubusercontent.com/17688784/40234363-fb90bb06-5a7c-11e8-9950-9d0b36323188.png)
+![usecase](https://user-images.githubusercontent.com/17688784/49567673-8a9d6380-f915-11e8-9ab7-2cb2c27b05d5.png)
 
 **Figura 3:** Diagrama de caso de uso do sistema.
 
 ### Entidade Relacionamento
 Abaixo segue a modelagem do diagrama de entidade relacionamento:
-![Diagrama ER](https://user-images.githubusercontent.com/17688784/42141474-dbcada9c-7d7f-11e8-955e-b5c857772009.png)
+![diagramaer](https://user-images.githubusercontent.com/17688784/49567532-2aa6bd00-f915-11e8-8603-38e87ce0fcfa.png)
 
 **Figura 4:** Diagrama ER do sistema.
 
